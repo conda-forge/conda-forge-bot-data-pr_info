@@ -257,7 +257,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5509729309.json"
+        "closed_by": "carlodri",
+        "labels": [],
+        "merged": false,
+        "number": 31,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -268,7 +272,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5515970110.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 32,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
