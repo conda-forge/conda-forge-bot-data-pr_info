@@ -149,25 +149,24 @@
         "migrator_version": 0,
         "version": "1.3"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5545018074.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "zstd16"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.02.09.23.12.11",
-  "pre_pr_migrator_attempt_ts": {
-    "zstd16": 1795900113
-  },
-  "pre_pr_migrator_attempts": {
-    "zstd16": 9
-  },
-  "pre_pr_migrator_status": {
-    "zstd16": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "win_64_: Cannot solve the request because of: clangdev 18.1.8.* cling_1.2* cannot be installed because there are no viable options:\n├─ clangdev 18.1.8 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n└─ clangdev 18.1.8 would require\n   └─ zstd >=1.5.6,<1.6.0a0, for which no candidates were found.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46187734978'>bot CI job</a>)"
-    }
-  },
-  "smithy_version": "3.54.2"
+  "pinning_version": "2026.11.28.00.29.02",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
+  "smithy_version": "2026.11.6"
 }
