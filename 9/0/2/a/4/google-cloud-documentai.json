@@ -28,7 +28,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3279059284.json"
+        "closed_by": "MartinHoloubekQC",
+        "labels": [],
+        "merged": false,
+        "number": 11,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -39,7 +43,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3365947396.json"
+        "closed_by": "MartinHoloubekQC",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -50,7 +58,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3437087799.json"
+        "closed_by": "MartinHoloubekQC",
+        "labels": [],
+        "merged": false,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -61,7 +73,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3469475210.json"
+        "closed_by": "MartinHoloubekQC",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
