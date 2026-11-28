@@ -154,10 +154,10 @@
   "bad": false,
   "pinning_version": "2026.02.09.23.12.11",
   "pre_pr_migrator_attempt_ts": {
-    "zstd16": 1795863405
+    "zstd16": 1795867271
   },
   "pre_pr_migrator_attempts": {
-    "zstd16": 4
+    "zstd16": 5
   },
   "pre_pr_migrator_status": {
     "zstd16": {
@@ -166,7 +166,7 @@
       "messages": [
         "win_64_: Cannot solve the request because of: clangdev 18.1.8.* cling_1.2* cannot be installed because there are no viable options:\n├─ clangdev 18.1.8 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n└─ clangdev 18.1.8 would require\n   └─ zstd >=1.5.6,<1.6.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46136387948'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46141133356'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.54.2"
