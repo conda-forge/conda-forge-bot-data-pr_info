@@ -422,10 +422,10 @@
   "bad": false,
   "pinning_version": "2026.10.21.02.26.19",
   "pre_pr_migrator_attempt_ts": {
-    "python315": 1795945970
+    "python315": 1795956251
   },
   "pre_pr_migrator_attempts": {
-    "python315": 2
+    "python315": 3
   },
   "pre_pr_migrator_status": {
     "python315": {
@@ -443,7 +443,7 @@
         "osx_64_python3.14.____cp314: Cannot solve the request because of: tensordict >=0.14.2,<0.15.0 cannot be installed because there are no viable options:\n├─ tensordict 0.14.3 would require\n│  └─ python_abi 3.12.* *_cp312, for which no candidates were found.\n├─ tensordict 0.14.3 would require\n│  └─ python_abi 3.11.* *_cp311, for which no candidates were found.\n├─ tensordict 0.14.2 | 0.14.3 would require\n│  └─ libtorch >=2.13.0,<2.14.0a0, for which no candidates were found.\n└─ tensordict 0.14.2 would require\n   └─ python_abi 3.13.* *_cp313, for which no candidates were found.\n",
         "osx_64_python3.15.____cp315: Cannot solve the request because of: pytorch 2.14.* cannot be installed because there are no viable options:\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.14,<3.15.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n└─ pytorch 2.14.1 would require\n   └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46240183318'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46259514750'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.10.21"
