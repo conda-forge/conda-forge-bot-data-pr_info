@@ -1054,6 +1054,19 @@
         "name": "static_lib_migrator",
         "static_libs": "linux-64::llvmdev 22.1.8 root_64200_h0a02df8_5;linux-aarch64::llvmdev 22.1.8 default_h50fdb45_5;linux-ppc64le::llvmdev 22.1.8 default_h700c5c7_5;osx-64::llvmdev 22.1.8 default_h445efeb_5;osx-arm64::llvmdev 22.1.8 default_hdda20b0_5;win-64::llvmdev 22.1.8 default_hc42216f_5"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5553873034.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "rc",
+        "migrator_name": "StaticLibMigrator",
+        "migrator_version": 0,
+        "name": "static_lib_migrator",
+        "static_libs": "linux-64::llvmdev 22.1.8 root_64200_h0a02df8_5;linux-aarch64::llvmdev 22.1.8 default_h50fdb45_5;linux-ppc64le::llvmdev 22.1.8 default_h700c5c7_5;osx-64::llvmdev 22.1.8 default_h445efeb_5;osx-arm64::llvmdev 22.1.8 default_hdda20b0_5;win-64::llvmdev 22.1.8 default_hc42216f_5"
+      }
     }
   ],
   "bad": false,
