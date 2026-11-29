@@ -10264,10 +10264,22 @@
         "migrator_version": 0,
         "version": "0.38.2"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5556395129.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315t"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.23.18.15.48",
+  "pinning_version": "2026.11.29.19.00.23",
   "pre_pr_migrator_attempt_ts": {
     "s2n177": 1786470364
   },
