@@ -309,36 +309,24 @@
         "migrator_version": 0,
         "name": "lz4_c111"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5549920417.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "zstd16"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.13.10.23.16",
-  "pre_pr_migrator_attempt_ts": {
-    "zstd16": 1795936351
-  },
-  "pre_pr_migrator_attempts": {
-    "zstd16": 9
-  },
-  "pre_pr_migrator_status": {
-    "zstd16": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "linux_64_python3.11.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "linux_64_python3.12.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "linux_64_python3.13.____cp313: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "linux_64_python3.14.____cp314: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_64_python3.11.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_64_python3.12.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_64_python3.13.____cp313: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_64_python3.14.____cp314: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_arm64_python3.11.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_arm64_python3.12.____cpython: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_arm64_python3.13.____cp313: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
-        "osx_arm64_python3.14.____cp314: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46235644248'>bot CI job</a>)"
-    }
-  },
+  "pinning_version": "2026.11.29.02.31.11",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
   "smithy_version": "2026.11.6"
 }
