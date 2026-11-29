@@ -314,10 +314,10 @@
   "bad": false,
   "pinning_version": "2026.11.13.10.23.16",
   "pre_pr_migrator_attempt_ts": {
-    "zstd16": 1795910625
+    "zstd16": 1795912774
   },
   "pre_pr_migrator_attempts": {
-    "zstd16": 3
+    "zstd16": 4
   },
   "pre_pr_migrator_status": {
     "zstd16": {
@@ -337,7 +337,7 @@
         "osx_arm64_python3.13.____cp313: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n",
         "osx_arm64_python3.14.____cp314: Cannot solve the request because of: rocksdb 6.29.5.* cannot be installed because there are no viable options:\n├─ rocksdb 6.29.5 would require\n│  └─ zstd >=1.5.7,<1.6.0a0, for which no candidates were found.\n├─ rocksdb 6.29.5 would require\n│  └─ lz4-c >=1.10.0,<1.11.0a0, for which no candidates were found.\n└─ rocksdb 6.29.5 would require\n   └─ lz4-c >=1.9.3,<1.10.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46203140159'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46205651733'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.11.6"
