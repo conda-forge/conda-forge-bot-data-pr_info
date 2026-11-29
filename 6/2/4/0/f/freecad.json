@@ -1332,10 +1332,22 @@
         "migrator_version": 0,
         "name": "occt802"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5549873780.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "vtk972"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.23.03.42.54",
+  "pinning_version": "2026.11.29.02.31.11",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
