@@ -514,10 +514,10 @@
   "bad": false,
   "pinning_version": "2026.11.01.17.31.10",
   "pre_pr_migrator_attempt_ts": {
-    "python315": 1795918981
+    "python315": 1795937032
   },
   "pre_pr_migrator_attempts": {
-    "python315": 1
+    "python315": 2
   },
   "pre_pr_migrator_status": {
     "python315": {
@@ -529,7 +529,7 @@
         "linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15python3.15.____cp315: Cannot solve the request because of: pytorch 2.14.* cannot be installed because there are no viable options:\n├─ pytorch 2.14.1 would require\n│  └─ cuda-version >=12.9,<13, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.14,<3.15.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n└─ pytorch 2.14.1 would require\n   └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n",
         "osx_64_python3.15.____cp315: Cannot solve the request because of: pytorch 2.14.* cannot be installed because there are no viable options:\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.14,<3.15.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ pytorch 2.14.1 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n└─ pytorch 2.14.1 would require\n   └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46213233230'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46235644248'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.10.24"
