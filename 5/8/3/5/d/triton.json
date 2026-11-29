@@ -421,10 +421,22 @@
         "migrator_version": 0,
         "name": "zstd16"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/760f6ecd-ebc8-42dd-b5f3-c4224af45d9c.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.26.11.07.18",
+  "pinning_version": "2026.11.28.21.29.08",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
