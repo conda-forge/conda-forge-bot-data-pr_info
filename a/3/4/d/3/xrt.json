@@ -136,7 +136,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3258055107.json"
+        "closed_by": "mrakitin",
+        "labels": [],
+        "merged": false,
+        "number": 17,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -147,7 +151,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5007722147.json"
+        "closed_by": "mrakitin",
+        "labels": [],
+        "merged": false,
+        "number": 18,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
