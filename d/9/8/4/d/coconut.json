@@ -320,6 +320,17 @@
         "migrator_version": 0,
         "version": "3.3.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/0a8ccb6c-6000-4852-b6f1-cdb5e8ef09a7.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "NoarchPythonMinMigrator",
+        "migrator_version": 1,
+        "name": "noarch_python_min"
+      }
     }
   ],
   "bad": false,
