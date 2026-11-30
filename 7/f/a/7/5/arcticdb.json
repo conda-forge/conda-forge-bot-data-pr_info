@@ -6096,10 +6096,14 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5448738400.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [],
+        "merged": false,
+        "number": 644,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796043781.8410614,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "7.1.0"
