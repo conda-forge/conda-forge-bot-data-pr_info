@@ -131,7 +131,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5269750688.json"
+        "closed_by": "jan-janssen",
+        "labels": [],
+        "merged": false,
+        "number": 20,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -142,7 +146,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5373671069.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 21,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
