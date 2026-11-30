@@ -69651,10 +69651,22 @@
         "name": "pythia8",
         "pin_version": "8.318"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5556745789.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "starlink_ast",
+        "pin_version": "9.6.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.29.02.31.11",
+  "pinning_version": "2026.11.29.19.00.23",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
