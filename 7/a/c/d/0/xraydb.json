@@ -158,7 +158,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5233959661.json"
+        "closed_by": "newville",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -169,7 +173,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5535979355.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 17,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
