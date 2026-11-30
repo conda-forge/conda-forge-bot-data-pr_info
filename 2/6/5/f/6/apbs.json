@@ -144,6 +144,18 @@
         "migrator_version": 0,
         "version": "3.5.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5563793621.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libintl10"
+      }
     }
   ],
   "bad": false,
