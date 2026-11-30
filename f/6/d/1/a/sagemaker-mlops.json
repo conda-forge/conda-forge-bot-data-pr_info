@@ -261,7 +261,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5352699771.json"
+        "closed_by": "aviruthen",
+        "labels": [],
+        "merged": false,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -272,7 +276,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5562156683.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
