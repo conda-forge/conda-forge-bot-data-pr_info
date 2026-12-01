@@ -69642,7 +69642,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5550704102.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 9323,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
