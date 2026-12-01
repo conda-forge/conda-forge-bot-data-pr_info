@@ -69687,10 +69687,22 @@
         "migrator_version": 0,
         "name": "starlink_ast960"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5586144042.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libdeflate",
+        "pin_version": "1.27"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.30.01.20.56",
+  "pinning_version": "2026.11.30.12.03.06",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
