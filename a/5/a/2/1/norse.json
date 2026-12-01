@@ -375,25 +375,24 @@
         "migrator_version": 0,
         "name": "pytorch214"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5580518176.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "pytorch215"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.10.25.00.13.22",
-  "pre_pr_migrator_attempt_ts": {
-    "pytorch215": 1796101077
-  },
-  "pre_pr_migrator_attempts": {
-    "pytorch215": 2
-  },
-  "pre_pr_migrator_status": {
-    "pytorch215": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "osx_64_python3.11.____cpython: Cannot solve the request because of: torchvision >=0.10.0 cannot be installed because there are no viable options:\n├─ torchvision 0.29.2 would require\n│  └─ python_abi 3.15.* *_cp315, for which no candidates were found.\n├─ torchvision 0.29.1 | 0.29.2 would require\n│  └─ libtorch >=2.14.1,<2.15.0a0, for which no candidates were found.\n├─ torchvision 0.28.0 would require\n│  └─ libtorch >=2.13.0,<2.14.0a0, for which no candidates were found.\n├─ torchvision 0.28.0 would require\n│  └─ libtorch >=2.12.1,<2.13.0a0, for which no candidates were found.\n├─ torchvision 0.27.0 | 0.27.1 would require\n│  └─ libtorch >=2.12.0,<2.13.0a0, for which no candidates were found.\n├─ torchvision 0.26.0 would require\n│  └─ libtorch >=2.11.0,<2.12.0a0, for which no candidates were found.\n├─ torchvision 0.25.0 | 0.26.0 | ... | 0.29.2 would require\n│  └─ python_abi 3.14.* *_cp314, for which no candidates were found.\n├─ torchvision 0.25.0 | 0.26.0 would require\n│  └─ libtorch >=2.10.0,<2.11.0a0, for which no candidates were found.\n├─ torchvision 0.24.0 | 0.24.1 | 0.25.0 would require\n│  └─ libtorch >=2.9.1,<2.10.0a0, for which no candidates were found.\n├─ torchvision 0.23.0 | 0.24.0 would require\n│  └─ libtorch >=2.8.0,<2.9.0a0, for which no candidates were found.\n├─ torchvision 0.22.0 | 0.22.1 | 0.23.0 | 0.24.0 would require\n│  └─ libtorch >=2.7.1,<2.8.0a0, for which no candidates were found.\n├─ torchvision 0.22.0 would require\n│  └─ libtorch >=2.7.0,<2.8.0a0, for which no candidates were found.\n├─ torchvision 0.21.0 would require\n│  └─ libtorch >=2.6.0,<2.7.0a0, for which no candidates were found.\n├─ torchvision 0.20.1 | 0.22.0 | ... | 0.29.2 would require\n│  └─ python_abi 3.13.* *_cp313, for which no candidates were found.\n├─ torchvision 0.20.1 | 0.21.0 | ... | 0.27.1 would require\n│  └─ python_abi 3.10.* *_cp310, for which no candidates were found.\n├─ torchvision 0.20.1 | 0.22.0 | ... | 0.29.2 would require\n│  └─ python_abi 3.12.* *_cp312, for which no candidates were found.\n├─ torchvision 0.20.1 | 0.22.0 would require\n│  └─ python_abi 3.9.* *_cp39, for which no candidates were found.\n├─ torchvision 0.20.1 would require\n│  └─ libtorch >=2.5.1,<2.6.0a0, for which no candidates were found.\n├─ torchvision 0.19.1 would require\n│  └─ libtorch >=2.4.1,<2.5.0a0, for which no candidates were found.\n├─ torchvision 0.19.0 | 0.19.1 would require\n│  └─ libtorch >=2.4.0,<2.5.0a0, for which no candidates were found.\n├─ torchvision 0.18.0 | 0.18.1 would require\n│  └─ libtorch >=2.3.0,<2.4.0a0, for which no candidates were found.\n├─ torchvision 0.16.1 would require\n│  └─ libtorch >=2.1.2,<2.2.0a0, for which no candidates were found.\n├─ torchvision 0.12.0 | 0.13.0 | ... | 0.16.1 would require\n│  └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n├─ torchvision 0.10.0 | 0.10.1 | ... | 0.16.1 would require\n│  └─ python >=3.8,<3.9.0a0, for which no candidates were found.\n├─ torchvision 0.10.0 | 0.10.1 | ... | 0.13.0 would require\n│  └─ python >=3.7,<3.8.0a0, for which no candidates were found.\n├─ torchvision 0.10.0 | 0.10.1 would require\n│  └─ python >=3.6,<3.7.0a0, for which no candidates were found.\n└─ torchvision 0.10.0 | 0.10.1 | ... | 0.16.1 would require\n   └─ python >=3.9,<3.10.0a0, for which no candidates were found.\npytorch >=2.15.0,<2.16.0a0 cannot be installed because there are no viable options:\n├─ pytorch 2.15.0 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n├─ pytorch 2.15.0 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ pytorch 2.15.0 would require\n│  └─ python >=3.15,<3.16.0a0, for which no candidates were found.\n└─ pytorch 2.15.0 would require\n   └─ python >=3.14,<3.15.0a0, for which no candidates were found.\nThe following packages are incompatible\n├─ pytorch >=2.15.0,<2.16.0a0 can be installed with any of the following options:\n│  └─ pytorch 2.15.0\n└─ torchvision >=0.10.0 cannot be installed because there are no viable options:\n   ├─ torchvision 0.16.1 would require\n   │  ├─ pytorch ==2.1 cpu*, which cannot be installed because there are no viable options:\n   │  │  ├─ pytorch 2.1.0, which conflicts with the versions reported above.\n   │  │  ├─ pytorch 2.1.0, which conflicts with the versions reported above.\n   │  │  ├─ pytorch 2.1.0 would require\n   │  │  │  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n   │  │  ├─ pytorch 2.1.0 would require\n   │  │  │  └─ python >=3.8,<3.9.0a0, for which no candidates were found.\n   │  │  ├─ pytorch 2.1.0 would require\n   │  │  │  └─ python >=3.9,<3.10.0a0, for which no candidates were found.\n   │  │  └─ pytorch 2.1.0 would require\n   │  │     └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n   │  └─ pytorch >=2.1.0,<2.2.0a0, which cannot be installed because there are no viable options:\n   │     ├─ pytorch 2.1.2 would require\n   │     │  └─ libtorch 2.1.2.*, for which no candidates were found.\n   │     ├─ pytorch 2.1.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.1.0, which conflicts with the versions reported above.\n   ├─ torchvision 0.15.2 would require\n   │  └─ pytorch ==2.0 cpu*, which cannot be installed because there are no viable options:\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n   │     ├─ pytorch 2.0.0 would require\n   │     │  └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n   │     ├─ pytorch 2.0.0 would require\n   │     │  └─ python >=3.9,<3.10.0a0, for which no candidates were found.\n   │     └─ pytorch 2.0.0 would require\n   │        └─ python >=3.8,<3.9.0a0, for which no candidates were found.\n   └─ torchvision 0.15.1 | 0.15.2 would require\n      └─ pytorch >=2.0.0,<2.1.0a0, which cannot be installed because there are no viable options:\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n         ├─ pytorch 2.0.0, which conflicts with the versions reported above.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46572946605'>bot CI job</a>)"
-    }
-  },
-  "smithy_version": "2026.10.24"
+  "pinning_version": "2026.11.30.12.03.06",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
+  "smithy_version": "2026.11.6"
 }
