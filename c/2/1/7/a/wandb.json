@@ -2009,7 +2009,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4894520837.json"
+        "closed_by": "dmitryduev",
+        "labels": [],
+        "merged": false,
+        "number": 189,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2020,7 +2024,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5423313079.json"
+        "closed_by": "dmitryduev",
+        "labels": [],
+        "merged": false,
+        "number": 190,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2031,7 +2039,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5424389166.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 191,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
