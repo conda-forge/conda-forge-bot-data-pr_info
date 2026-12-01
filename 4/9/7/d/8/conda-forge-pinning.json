@@ -69699,6 +69699,18 @@
         "name": "libdeflate",
         "pin_version": "1.27"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5589078757.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "cmocka",
+        "pin_version": "2.0.3"
+      }
     }
   ],
   "bad": false,
