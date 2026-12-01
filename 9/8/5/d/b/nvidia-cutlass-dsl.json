@@ -72,7 +72,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5387207593.json"
+        "closed_by": "carterbox",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -96,7 +100,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5588976890.json"
+        "closed_by": "carterbox",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
