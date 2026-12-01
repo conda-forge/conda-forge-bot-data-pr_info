@@ -312,7 +312,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5559098150.json"
+        "closed_by": "evhub",
+        "labels": [],
+        "merged": false,
+        "number": 44,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
