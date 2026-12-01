@@ -69739,6 +69739,18 @@
         "name": "mimalloc",
         "pin_version": "3.7.2"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5592108812.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libyarp",
+        "pin_version": "4.0.2"
+      }
     }
   ],
   "bad": false,
