@@ -738,10 +738,21 @@
         "migrator_version": 0,
         "name": "snappy13"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5576178618.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2026.5.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.07.01.17.07",
+  "pinning_version": "2026.11.30.12.03.06",
   "pre_pr_migrator_attempt_ts": {
     "python315": 1796027383
   },
