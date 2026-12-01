@@ -160,10 +160,22 @@
         "migrator_version": 0,
         "version": "0.19.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5595100712.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libgbm11"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.23.21.59.13",
+  "pinning_version": "2026.12.01.14.42.25",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
