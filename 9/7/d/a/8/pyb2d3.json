@@ -41,7 +41,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3071174660.json"
+        "closed_by": "DerThorsten",
+        "labels": [],
+        "merged": false,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -52,7 +56,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3088784738.json"
+        "closed_by": "DerThorsten",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -63,7 +71,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3099069205.json"
+        "closed_by": "DerThorsten",
+        "labels": [],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -74,7 +86,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5319102220.json"
+        "closed_by": "DerThorsten",
+        "labels": [],
+        "merged": false,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
