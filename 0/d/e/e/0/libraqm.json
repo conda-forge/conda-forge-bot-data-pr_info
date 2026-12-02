@@ -51,10 +51,21 @@
         "migrator_version": 1,
         "name": "support windows arm64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5609576443.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "LinuxRISCV64",
+        "migrator_version": 1,
+        "name": "support linux riscv64 platform"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.09.21.11.10.01",
+  "pinning_version": "2026.12.02.09.40.03",
   "pre_pr_migrator_attempt_ts": {
     "python315": 1788636808
   },
@@ -82,5 +93,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/33986456018'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.9.19"
+  "smithy_version": "2026.11.6"
 }
