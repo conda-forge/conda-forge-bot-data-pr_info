@@ -398,7 +398,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3930498122.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 32,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -409,7 +413,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4120849096.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -420,7 +428,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4204365030.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -431,7 +443,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4378933496.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 35,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
