@@ -2571,7 +2571,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5542085535.json"
+        "closed_by": "fzumstein",
+        "labels": [],
+        "merged": false,
+        "number": 218,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2582,7 +2586,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5577711003.json"
+        "closed_by": "fzumstein",
+        "labels": [],
+        "merged": false,
+        "number": 219,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2593,7 +2601,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5604874214.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 220,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
