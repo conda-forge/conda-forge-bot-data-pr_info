@@ -329,7 +329,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2264789828.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": false,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -397,7 +405,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3242856351.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -408,7 +420,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3368932733.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -419,7 +435,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3498868408.json"
+        "closed_by": "Tobias-Fischer",
+        "labels": [],
+        "merged": false,
+        "number": 35,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -430,10 +450,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5026486697.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 36,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796175781.2179115,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
@@ -442,10 +470,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5199390206.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 37,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796175781.2180834,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
@@ -454,7 +490,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5525869012.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 39,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
