@@ -587,7 +587,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5505502241.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 48,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -598,10 +602,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5519952061.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 49,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796206195.904659,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "7.19.1"
@@ -609,7 +621,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5535958381.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 50,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
