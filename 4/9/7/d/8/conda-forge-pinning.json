@@ -69751,6 +69751,18 @@
         "name": "libyarp",
         "pin_version": "4.0.2"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5601453060.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libgbm11"
+      }
     }
   ],
   "bad": false,
