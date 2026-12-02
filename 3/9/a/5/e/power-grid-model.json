@@ -8986,10 +8986,21 @@
         "migrator_version": 0,
         "version": "1.13.246"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5608241421.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "1.13.247"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.01.14.42.25",
+  "pinning_version": "2026.12.02.09.40.03",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
