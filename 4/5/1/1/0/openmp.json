@@ -1807,10 +1807,21 @@
         "migrator_version": 0,
         "version": "23.1.6"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5597318293.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "23.1.7"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.17.22.35.44",
+  "pinning_version": "2026.12.01.14.42.25",
   "pre_pr_migrator_attempt_ts": {
     "supportwindowsarm64platform": 1781733880
   },
