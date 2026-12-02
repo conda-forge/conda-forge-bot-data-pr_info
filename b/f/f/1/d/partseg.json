@@ -249,7 +249,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5558387872.json"
+        "closed_by": "Czaki",
+        "labels": [],
+        "merged": false,
+        "number": 27,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -260,7 +264,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5598317989.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
