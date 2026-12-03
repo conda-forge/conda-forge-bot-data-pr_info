@@ -370,7 +370,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4350954739.json"
+        "closed_by": "tcompa",
+        "labels": [],
+        "merged": false,
+        "number": 42,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -381,7 +385,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4981795621.json"
+        "closed_by": "tcompa",
+        "labels": [],
+        "merged": false,
+        "number": 43,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
