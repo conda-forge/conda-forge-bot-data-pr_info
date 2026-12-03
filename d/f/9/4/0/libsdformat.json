@@ -2099,6 +2099,18 @@
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5634380689.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v12",
+        "migrator_name": "LinuxRISCV64",
+        "migrator_version": 1,
+        "name": "support linux riscv64 platform"
+      }
     }
   ],
   "bad": false,
