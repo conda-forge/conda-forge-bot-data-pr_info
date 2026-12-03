@@ -126,7 +126,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2198602799.json"
+        "closed_by": "C-Achard",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -137,7 +141,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2250448361.json"
+        "closed_by": "C-Achard",
+        "labels": [],
+        "merged": false,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -148,7 +156,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2261132510.json"
+        "closed_by": "C-Achard",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -159,7 +171,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3723635312.json"
+        "closed_by": "C-Achard",
+        "labels": [],
+        "merged": false,
+        "number": 15,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -170,7 +186,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5497655593.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 18,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
