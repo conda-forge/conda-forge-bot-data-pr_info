@@ -264,12 +264,24 @@
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5206e283-f247-4e90-b4de-0e1f267837bd.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "elfutils0196"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.30.12.03.06",
+  "pinning_version": "2026.12.03.13.32.35",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
