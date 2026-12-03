@@ -369,7 +369,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3111540758.json"
+        "closed_by": "backmari",
+        "labels": [],
+        "merged": false,
+        "number": 52,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -393,7 +397,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4183258565.json"
+        "closed_by": "backmari",
+        "labels": [],
+        "merged": false,
+        "number": 56,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -404,7 +412,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4833609538.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 57,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
