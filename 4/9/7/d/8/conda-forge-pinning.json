@@ -69791,6 +69791,18 @@
         "name": "moab",
         "pin_version": "5.7"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5617182718.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "rocksdb",
+        "pin_version": "11.14"
+      }
     }
   ],
   "bad": false,
