@@ -2844,10 +2844,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5207385412.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 444,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796272051.9079502,
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
@@ -2931,10 +2939,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5305146545.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 450,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796272051.9082108,
         "branch": "4.4.x",
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
@@ -2943,10 +2959,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5308185240.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 451,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796272051.908247,
         "branch": "4.5.x",
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
