@@ -2594,7 +2594,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4232194192.json"
+        "closed_by": "isuruf",
+        "labels": [],
+        "merged": false,
+        "number": 422,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2863,7 +2867,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5270773129.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 445,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2876,7 +2888,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5270817063.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 446,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2905,7 +2925,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5299553158.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 448,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3045,7 +3073,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5599913302.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 456,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3058,7 +3094,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5599965682.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 457,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3071,7 +3115,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5612703565.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 458,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
