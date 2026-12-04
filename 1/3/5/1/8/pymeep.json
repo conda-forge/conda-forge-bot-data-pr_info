@@ -935,10 +935,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5404388636.json"
+        "closed_by": "oskooi",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 116,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796425384.2450411,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "1.36.0"
