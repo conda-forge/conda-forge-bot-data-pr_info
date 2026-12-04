@@ -34,12 +34,23 @@
         "migrator_version": 0,
         "name": "ocaml552"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5654446811.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "6.1.4"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.23.18.15.48",
+  "pinning_version": "2026.12.04.16.22.47",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
