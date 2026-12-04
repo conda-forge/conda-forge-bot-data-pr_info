@@ -1515,6 +1515,19 @@
         "migrator_version": 0,
         "name": "elfutils0196"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/cd429ecd-0985-41ed-9b86-f777197c76a4.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v7",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "elfutils0196"
+      }
     }
   ],
   "bad": false,
