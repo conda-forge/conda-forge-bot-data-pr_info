@@ -190,10 +190,21 @@
         "migrator_version": 0,
         "name": "pytorch215"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5648728526.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "3.7.1"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.30.12.03.06",
+  "pinning_version": "2026.12.04.09.30.40",
   "pre_pr_migrator_attempt_ts": {
     "capnproto150": 1784395347,
     "pytorch211": 1783158034,
@@ -230,5 +241,5 @@
       "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/31199792569"
     }
   },
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
