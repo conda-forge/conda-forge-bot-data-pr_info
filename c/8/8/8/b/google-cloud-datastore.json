@@ -807,7 +807,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5283610698.json"
+        "closed_by": "xylar",
+        "labels": [],
+        "merged": false,
+        "number": 74,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -818,7 +822,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5643731185.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 75,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
