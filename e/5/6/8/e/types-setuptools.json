@@ -2020,12 +2020,23 @@
         "migrator_version": 0,
         "version": "84.2.0.20261122"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5645634922.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "84.2.0.20261204"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.22.03.14.01",
+  "pinning_version": "2026.12.04.05.37.15",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
