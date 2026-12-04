@@ -69871,10 +69871,22 @@
         "migrator_version": 0,
         "name": "elfutils0197"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5641666933.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "elfutils0196"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.03.13.32.35",
+  "pinning_version": "2026.12.04.02.37.47",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
