@@ -2023,7 +2023,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5450587938.json"
+        "closed_by": "sblauth",
+        "labels": [],
+        "merged": false,
+        "number": 303,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2036,7 +2040,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5629943780.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 304,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
