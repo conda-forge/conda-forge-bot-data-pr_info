@@ -845,11 +845,11 @@
   "bad": false,
   "pinning_version": "2026.09.10.17.42.53",
   "pre_pr_migrator_attempt_ts": {
-    "geos3150": 1796379940,
+    "geos3150": 1796388550,
     "geos3151": 1796387665
   },
   "pre_pr_migrator_attempts": {
-    "geos3150": 527,
+    "geos3150": 528,
     "geos3151": 146
   },
   "pre_pr_migrator_status": {
