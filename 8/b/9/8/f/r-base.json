@@ -2581,7 +2581,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4232188572.json"
+        "closed_by": "isuruf",
+        "labels": [],
+        "merged": false,
+        "number": 421,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
