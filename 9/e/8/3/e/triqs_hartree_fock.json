@@ -11,6 +11,18 @@
         "migrator_version": 0,
         "name": "hdf52"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/2950f129-91c7-4d52-ae53-21d9f517e7a5.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "mpich5"
+      }
     }
   ],
   "bad": false,
