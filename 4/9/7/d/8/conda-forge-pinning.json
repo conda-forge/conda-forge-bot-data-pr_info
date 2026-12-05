@@ -69971,6 +69971,18 @@
         "migrator_version": 0,
         "name": "mimalloc372"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5657282422.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "ucx",
+        "pin_version": "1.23"
+      }
     }
   ],
   "bad": false,
