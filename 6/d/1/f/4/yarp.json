@@ -1162,6 +1162,19 @@
         "migrator_version": 0,
         "name": "librerun_sdk0450"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5660958206.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v3",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "librerun_sdk0450"
+      }
     }
   ],
   "bad": false,
