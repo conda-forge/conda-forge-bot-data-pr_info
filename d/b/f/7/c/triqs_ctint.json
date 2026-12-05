@@ -1,6 +1,22 @@
 {
+  "PRed": [
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/33a64c32-c1c9-49d0-8b5a-75d0cfe1193e.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "mpich5"
+      }
+    }
+  ],
   "bad": false,
+  "pinning_version": "2026.12.04.16.22.47",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
-  "pre_pr_migrator_status": {}
+  "pre_pr_migrator_status": {},
+  "smithy_version": "2026.12.2"
 }
