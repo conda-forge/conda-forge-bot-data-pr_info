@@ -70059,6 +70059,18 @@
         "name": "poppler",
         "pin_version": "26.12"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5665539057.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libopenvino202650"
+      }
     }
   ],
   "bad": false,
