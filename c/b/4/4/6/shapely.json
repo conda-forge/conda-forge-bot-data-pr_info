@@ -846,11 +846,11 @@
   "pinning_version": "2026.09.10.17.42.53",
   "pre_pr_migrator_attempt_ts": {
     "geos3150": 1796423404,
-    "geos3151": 1796419972
+    "geos3151": 1796433999
   },
   "pre_pr_migrator_attempts": {
     "geos3150": 531,
-    "geos3151": 149
+    "geos3151": 150
   },
   "pre_pr_migrator_status": {
     "geos3150": {
