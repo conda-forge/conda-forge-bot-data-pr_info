@@ -425,7 +425,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5002313460.json"
+        "closed_by": "h-vetinari",
+        "labels": [],
+        "merged": false,
+        "number": 44,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -436,7 +440,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5010198313.json"
+        "closed_by": "h-vetinari",
+        "labels": [],
+        "merged": false,
+        "number": 45,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -447,7 +455,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5660085978.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 46,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
