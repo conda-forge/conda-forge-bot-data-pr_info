@@ -464,7 +464,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5458812194.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 40,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -475,7 +479,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5462108752.json"
+        "closed_by": "teo-tsirpanis",
+        "labels": [],
+        "merged": false,
+        "number": 41,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
