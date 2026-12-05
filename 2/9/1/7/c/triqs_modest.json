@@ -11,10 +11,22 @@
         "migrator_version": 0,
         "name": "libboost190"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/309d9f0f-f7a3-44da-a1bf-1b5d3f78e218.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "mpich5"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.04.16.22.47",
+  "pinning_version": "2026.12.05.03.17.46",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
