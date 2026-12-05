@@ -38,7 +38,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2776213496.json"
+        "closed_by": "h-vetinari",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
