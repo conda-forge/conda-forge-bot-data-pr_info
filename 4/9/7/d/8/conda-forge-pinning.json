@@ -70087,10 +70087,22 @@
         "migrator_version": 0,
         "name": "libopenvino202650"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5669027506.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libsrtp2283"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.05.10.36.19",
+  "pinning_version": "2026.12.05.17.45.18",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
