@@ -70047,6 +70047,18 @@
         "migrator_version": 0,
         "name": "librerun_sdk0450"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5665487051.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "poppler",
+        "pin_version": "26.12"
+      }
     }
   ],
   "bad": false,
