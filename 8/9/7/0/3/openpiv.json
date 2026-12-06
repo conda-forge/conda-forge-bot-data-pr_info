@@ -308,7 +308,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5316144804.json"
+        "closed_by": "alexlib",
+        "labels": [],
+        "merged": false,
+        "number": 69,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -319,7 +323,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5316942063.json"
+        "closed_by": "alexlib",
+        "labels": [],
+        "merged": false,
+        "number": 70,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -330,7 +338,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5654147603.json"
+        "closed_by": "alexlib",
+        "labels": [],
+        "merged": false,
+        "number": 71,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -341,7 +353,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5668739261.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 72,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
