@@ -70151,6 +70151,18 @@
         "name": "libunistring",
         "pin_version": "1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5674783267.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "poppler2612"
+      }
     }
   ],
   "bad": false,
