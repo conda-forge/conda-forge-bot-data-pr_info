@@ -940,7 +940,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5648968783.json"
+        "closed_by": "tkittel",
+        "labels": [],
+        "merged": false,
+        "number": 127,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
