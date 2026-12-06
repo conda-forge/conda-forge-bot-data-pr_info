@@ -26640,6 +26640,19 @@
         "migrator_version": 0,
         "name": "simdjson54"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5676072905.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "23.x",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "simdjson54"
+      }
     }
   ],
   "bad": false,
