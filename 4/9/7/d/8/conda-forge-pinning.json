@@ -70171,10 +70171,22 @@
         "migrator_version": 0,
         "name": "poppler2612"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5677052323.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "ls_hpack",
+        "pin_version": "2.4.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.06.07.41.53",
+  "pinning_version": "2026.12.06.08.07.19",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
