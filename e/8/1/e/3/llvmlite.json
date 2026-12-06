@@ -1056,7 +1056,7 @@
         "__lazy_json__": "pr_json/5553864858.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796591228.101895,
         "migrator_name": "StaticLibMigrator",
         "migrator_version": 0,
         "name": "static_lib_migrator",
