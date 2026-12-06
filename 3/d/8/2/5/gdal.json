@@ -10883,7 +10883,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5670161690.json"
+        "closed_by": "akrherz",
+        "labels": [],
+        "merged": false,
+        "number": 1272,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
