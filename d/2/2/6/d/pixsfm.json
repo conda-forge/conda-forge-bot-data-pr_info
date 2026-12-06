@@ -617,10 +617,22 @@
         "migrator_version": 0,
         "name": "pytorch215"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/48925a63-c12f-4134-b005-2fd6dd8d228d.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "pybind11_abi12"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.05.23.28.40",
+  "pinning_version": "2026.12.06.15.46.48",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
