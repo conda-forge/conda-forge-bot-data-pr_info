@@ -14604,10 +14604,21 @@
         "migrator_version": 0,
         "version": "6.170.28"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5669665379.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "6.170.29"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.04.05.37.15",
+  "pinning_version": "2026.12.05.20.43.23",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
