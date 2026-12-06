@@ -2085,12 +2085,24 @@
         "migrator_version": 0,
         "name": "pybind11_abi12"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5677348265.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "simdjson54"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.30.12.03.06",
+  "pinning_version": "2026.12.06.08.07.19",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
