@@ -10868,10 +10868,22 @@
         "migrator_version": 0,
         "name": "libdeflate127"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5670114634.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "poppler2612"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.03.07.52.25",
+  "pinning_version": "2026.12.05.20.43.23",
   "pre_pr_migrator_attempt_ts": {
     "zstd16": 1796387705
   },
