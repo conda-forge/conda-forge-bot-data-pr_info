@@ -379,7 +379,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4234380883.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -410,7 +414,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5201341707.json"
+        "closed_by": "ken-lauer",
+        "labels": [],
+        "merged": false,
+        "number": 36,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -458,7 +466,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5700433973.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 39,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
