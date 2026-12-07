@@ -10918,10 +10918,22 @@
         "migrator_version": 0,
         "name": "libpq19"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5700924659.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "pcre21049"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.07.00.08.58",
+  "pinning_version": "2026.12.07.17.35.33",
   "pre_pr_migrator_attempt_ts": {
     "libpq19": 1796668586,
     "zstd16": 1796607280
