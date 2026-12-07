@@ -361,12 +361,23 @@
         "migrator_version": 0,
         "version": "0.17.3"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5693231105.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "0.18.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.29.19.00.23",
+  "pinning_version": "2026.12.07.09.07.01",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
