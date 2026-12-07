@@ -70283,10 +70283,22 @@
         "migrator_version": 0,
         "name": "suitesparse7"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5684824544.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "uriparser",
+        "pin_version": "1"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.06.21.14.27",
+  "pinning_version": "2026.12.07.00.08.58",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
