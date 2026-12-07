@@ -5628,10 +5628,22 @@
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5691138556.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "aws_dev26"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.04.09.30.40",
+  "pinning_version": "2026.12.07.09.07.01",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
