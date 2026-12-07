@@ -219,7 +219,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3873908348.json"
+        "closed_by": "DavidLapous",
+        "labels": [],
+        "merged": false,
+        "number": 27,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -231,10 +235,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4732168643.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796629328.6180599,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
