@@ -526,6 +526,19 @@
         "migrator_version": 0,
         "name": "impi_devel2021_19"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5691121334.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "abi",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "impi_devel2021_19"
+      }
     }
   ],
   "bad": false,
