@@ -138,10 +138,10 @@
   "bad": false,
   "pinning_version": "2026.10.03.16.10.39",
   "pre_pr_migrator_attempt_ts": {
-    "python315": 1796141085
+    "python315": 1796618693
   },
   "pre_pr_migrator_attempts": {
-    "python315": 6
+    "python315": 7
   },
   "pre_pr_migrator_status": {
     "python315": {
@@ -151,7 +151,7 @@
         "osx_64_python3.14.____cp314: Cannot solve the request because of: onnxruntime * cannot be installed because there are no viable options:\n├─ onnxruntime 1.20.1 | 1.21.1 | 1.22.0 | 1.22.2 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ onnxruntime 1.17.0 | 1.17.1 | ... | 1.22.2 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n├─ onnxruntime 1.13.1 | 1.14.1 | ... | 1.22.2 would require\n│  └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n├─ onnxruntime 1.10.0 | 1.11.0 | ... | 1.22.2 would require\n│  └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 would require\n│  └─ python >=3.6,<3.7.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.19.2 would require\n│  └─ python >=3.9,<3.10.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.12.1 would require\n│  └─ python >=3.7,<3.8.0a0, for which no candidates were found.\n└─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.18.1 would require\n   └─ python >=3.8,<3.9.0a0, for which no candidates were found.\n",
         "osx_64_python3.15.____cp315: Cannot solve the request because of: onnxruntime * cannot be installed because there are no viable options:\n├─ onnxruntime 1.20.1 | 1.21.1 | 1.22.0 | 1.22.2 would require\n│  └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n├─ onnxruntime 1.17.0 | 1.17.1 | ... | 1.22.2 would require\n│  └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n├─ onnxruntime 1.13.1 | 1.14.1 | ... | 1.22.2 would require\n│  └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n├─ onnxruntime 1.10.0 | 1.11.0 | ... | 1.22.2 would require\n│  └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 would require\n│  └─ python >=3.6,<3.7.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.19.2 would require\n│  └─ python >=3.9,<3.10.0a0, for which no candidates were found.\n├─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.12.1 would require\n│  └─ python >=3.7,<3.8.0a0, for which no candidates were found.\n└─ onnxruntime 1.7.2 | 1.9.0 | ... | 1.18.1 would require\n   └─ python >=3.8,<3.9.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/46659005268'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/47739138907'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.9.23"
