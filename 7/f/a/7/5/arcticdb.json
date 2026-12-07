@@ -6169,10 +6169,21 @@
         "migrator_version": 0,
         "name": "zstd16"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5690406359.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "7.2.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.02.09.40.03",
+  "pinning_version": "2026.12.07.09.07.01",
   "pre_pr_migrator_attempt_ts": {
     "python315": 1796514399,
     "zstd16": 1796570837
@@ -6222,5 +6233,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/47661710927'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
