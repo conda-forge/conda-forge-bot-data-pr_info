@@ -1064,10 +1064,22 @@
         "migrator_version": 0,
         "name": "geos3151"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5688215805.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "geos3150"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.25.10.26.24",
+  "pinning_version": "2026.12.07.04.52.05",
   "pre_pr_migrator_attempt_ts": {
     "python315": 1796626348
   },
@@ -1089,5 +1101,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/47753386710'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
