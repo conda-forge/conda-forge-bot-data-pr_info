@@ -1073,7 +1073,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5553873034.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 149,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
