@@ -10879,7 +10879,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5670114634.json"
+        "closed_by": "akrherz",
+        "labels": [],
+        "merged": false,
+        "number": 1271,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -10908,7 +10912,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5686215605.json"
+        "closed_by": "akrherz",
+        "labels": [],
+        "merged": false,
+        "number": 1273,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -10921,7 +10929,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5700924659.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 1275,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
