@@ -140,7 +140,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/1607350815.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 38,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -151,7 +155,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2247056278.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 43,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -162,7 +170,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2247064970.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 44,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -174,7 +186,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2939540697.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 61,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -186,7 +202,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2939718702.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 62,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -197,7 +217,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4254908291.json"
+        "closed_by": "MementoRC",
+        "labels": [],
+        "merged": false,
+        "number": 78,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
