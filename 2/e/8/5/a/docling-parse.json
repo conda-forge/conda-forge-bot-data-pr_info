@@ -1054,7 +1054,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5298939729.json"
+        "closed_by": "kklein",
+        "labels": [],
+        "merged": false,
+        "number": 91,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1065,7 +1069,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5404951047.json"
+        "closed_by": "kklein",
+        "labels": [],
+        "merged": false,
+        "number": 92,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1076,7 +1084,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5439820440.json"
+        "closed_by": "kklein",
+        "labels": [],
+        "merged": false,
+        "number": 93,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1087,7 +1099,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5716637472.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 95,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
