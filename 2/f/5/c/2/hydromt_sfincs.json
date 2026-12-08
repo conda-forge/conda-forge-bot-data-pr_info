@@ -122,7 +122,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5124456720.json"
+        "closed_by": "roeldegoede",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
