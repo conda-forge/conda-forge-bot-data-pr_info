@@ -844,7 +844,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5684202186.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 57,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -855,7 +859,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5690471102.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 58,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -866,7 +874,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5696649532.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 59,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -877,7 +889,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5731587634.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 60,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
