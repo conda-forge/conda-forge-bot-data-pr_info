@@ -767,6 +767,19 @@
         "migrator_version": 0,
         "name": "libcups"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5734736000.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "java11",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "libcups"
+      }
     }
   ],
   "bad": false,
