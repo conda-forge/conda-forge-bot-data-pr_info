@@ -70395,6 +70395,18 @@
         "name": "azure_core_cpp",
         "pin_version": "1.16.5"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5724140013.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "re2",
+        "pin_version": "2026"
+      }
     }
   ],
   "bad": false,
