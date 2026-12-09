@@ -735,7 +735,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5645593117.json"
+        "closed_by": "jtpio",
+        "labels": [],
+        "merged": false,
+        "number": 62,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -746,7 +750,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5693459902.json"
+        "closed_by": "jtpio",
+        "labels": [],
+        "merged": false,
+        "number": 63,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
