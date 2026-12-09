@@ -70383,10 +70383,22 @@
         "name": "bxdecay0",
         "pin_version": "1.2.2"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5724133208.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "azure_core_cpp",
+        "pin_version": "1.16.5"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.08.02.01.13",
+  "pinning_version": "2026.12.08.15.55.45",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
