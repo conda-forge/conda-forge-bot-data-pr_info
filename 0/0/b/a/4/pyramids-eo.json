@@ -77,7 +77,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4929654806.json"
+        "closed_by": "MAfarrag",
+        "labels": [],
+        "merged": false,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -88,7 +92,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4956976123.json"
+        "closed_by": "MAfarrag",
+        "labels": [],
+        "merged": false,
+        "number": 11,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -99,7 +107,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5197153841.json"
+        "closed_by": "MAfarrag",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -110,7 +122,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5291879025.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
