@@ -758,12 +758,23 @@
         "migrator_version": 0,
         "version": "0.13.6"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5732054923.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "0.13.7-nightly.202612090619.fff764de8"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.02.09.40.03",
+  "pinning_version": "2026.12.08.21.25.02",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.2"
 }
