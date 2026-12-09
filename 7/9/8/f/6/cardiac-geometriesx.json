@@ -518,7 +518,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5651370049.json"
+        "closed_by": "finsberg",
+        "labels": [],
+        "merged": false,
+        "number": 40,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -529,7 +533,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5720074558.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 41,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
