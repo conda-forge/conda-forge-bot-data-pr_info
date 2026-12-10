@@ -2728,10 +2728,21 @@
         "migrator_version": 0,
         "version": "2.6.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5763444596.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2.7.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.04.09.30.40",
+  "pinning_version": "2026.12.10.13.15.29",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
