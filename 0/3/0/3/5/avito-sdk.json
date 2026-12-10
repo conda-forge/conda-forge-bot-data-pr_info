@@ -169,7 +169,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5643677246.json"
+        "closed_by": "eminsk",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -180,7 +184,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5664965094.json"
+        "closed_by": "eminsk",
+        "labels": [],
+        "merged": false,
+        "number": 17,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -191,7 +199,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5729589783.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 18,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
