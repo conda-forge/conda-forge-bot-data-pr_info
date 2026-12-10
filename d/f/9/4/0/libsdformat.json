@@ -2130,10 +2130,14 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5634411839.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [],
+        "merged": false,
+        "number": 194,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1796944788.777805,
         "branch": "v15",
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
