@@ -70455,6 +70455,18 @@
         "migrator_version": 0,
         "name": "bxdecay0122"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5753654158.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libscotch",
+        "pin_version": "7.0.18"
+      }
     }
   ],
   "bad": false,
