@@ -138,10 +138,22 @@
         "migrator_version": 0,
         "version": "1.2.2"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5757846457.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "geant41150"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.08.02.01.13",
+  "pinning_version": "2026.12.10.11.51.01",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
