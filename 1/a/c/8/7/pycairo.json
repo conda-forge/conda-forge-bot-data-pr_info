@@ -585,7 +585,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5746239704.json"
+        "closed_by": "pkgw",
+        "labels": [],
+        "merged": false,
+        "number": 59,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
