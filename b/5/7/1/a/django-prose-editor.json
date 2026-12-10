@@ -987,7 +987,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5666490567.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 76,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -998,7 +1002,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5752383454.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 77,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
