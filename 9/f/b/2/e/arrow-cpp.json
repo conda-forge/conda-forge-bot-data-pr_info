@@ -26803,6 +26803,18 @@
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5770437471.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "23.x",
+        "migrator_name": "LinuxRISCV64",
+        "migrator_version": 1,
+        "name": "support linux riscv64 platform"
+      }
     }
   ],
   "bad": false,
