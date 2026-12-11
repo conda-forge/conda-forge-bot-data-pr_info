@@ -2,7 +2,11 @@
   "PRed": [
     {
       "PR": {
-        "__lazy_json__": "pr_json/5762081948.json"
+        "closed_by": "baszalmstra",
+        "labels": [],
+        "merged": false,
+        "number": 1,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -14,7 +18,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5767544375.json"
+        "closed_by": "baszalmstra",
+        "labels": [],
+        "merged": false,
+        "number": 2,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
