@@ -6145,7 +6145,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5756095241.json"
+        "closed_by": "m-rossi",
+        "labels": [],
+        "merged": false,
+        "number": 507,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -6156,7 +6160,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5774036165.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 509,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
