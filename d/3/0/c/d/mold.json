@@ -486,7 +486,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2942261095.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 39,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -539,7 +543,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3246867992.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 43,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -551,7 +559,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3523245252.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 44,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -562,7 +574,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3539054772.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 45,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -574,7 +590,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3559997847.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 46,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -586,7 +606,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3612341392.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 47,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -598,7 +622,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3768728096.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 48,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -610,7 +638,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4094775828.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 49,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -622,7 +654,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4275431443.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 50,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -633,7 +669,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4518518207.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 53,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -644,7 +684,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4748401028.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 54,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -655,7 +699,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5029371170.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 59,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -666,7 +714,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5296711794.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 60,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -678,7 +730,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5443491248.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 61,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -690,7 +746,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5503292387.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 62,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -702,7 +762,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5524407266.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 63,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -714,7 +778,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5641919018.json"
+        "closed_by": "Hofer-Julian",
+        "labels": [],
+        "merged": false,
+        "number": 64,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
