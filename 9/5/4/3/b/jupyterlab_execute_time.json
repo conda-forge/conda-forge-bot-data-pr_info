@@ -164,7 +164,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3126741226.json"
+        "closed_by": "krassowski",
+        "labels": [],
+        "merged": false,
+        "number": 25,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -175,7 +179,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5766053034.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 26,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
