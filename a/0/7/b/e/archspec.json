@@ -144,7 +144,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5056056596.json"
+        "closed_by": "isuruf",
+        "labels": [],
+        "merged": false,
+        "number": 19,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -155,7 +159,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5491558150.json"
+        "closed_by": "isuruf",
+        "labels": [],
+        "merged": false,
+        "number": 20,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -166,7 +174,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5643142012.json"
+        "closed_by": "isuruf",
+        "labels": [],
+        "merged": false,
+        "number": 21,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
