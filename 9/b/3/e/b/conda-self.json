@@ -28,7 +28,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5651807475.json"
+        "closed_by": "jezdez",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
