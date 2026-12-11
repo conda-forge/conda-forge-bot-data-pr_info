@@ -538,7 +538,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5774611584.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 57,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -562,11 +570,11 @@
       "base_branch": "main",
       "kind": "not-solvable",
       "messages": [
-        "linux_64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n└─ python-lal 7.7.0 would require\n   └─ python >=3.11,<3.12.0a0, for which no candidates were found.\n",
-        "linux_aarch64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n└─ python-lal 7.7.0 would require\n   └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n",
-        "linux_ppc64le_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n└─ python-lal 7.7.0 would require\n   └─ python >=3.12,<3.13.0a0, for which no candidates were found.\n",
-        "osx_64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n└─ python-lal 7.7.0 would require\n   └─ python >=3.13,<3.14.0a0, for which no candidates were found.\n",
-        "osx_arm64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n└─ python-lal 7.7.0 would require\n   └─ python >=3.10,<3.11.0a0, for which no candidates were found.\n"
+        "linux_64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n\u2514\u2500 python-lal 7.7.0 would require\n   \u2514\u2500 python >=3.11,<3.12.0a0, for which no candidates were found.\n",
+        "linux_aarch64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n\u2514\u2500 python-lal 7.7.0 would require\n   \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n",
+        "linux_ppc64le_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n\u2514\u2500 python-lal 7.7.0 would require\n   \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n",
+        "osx_64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n\u2514\u2500 python-lal 7.7.0 would require\n   \u2514\u2500 python >=3.13,<3.14.0a0, for which no candidates were found.\n",
+        "osx_arm64_: Cannot solve the request because of: python-lal >=7.7.0 cannot be installed because there are no viable options:\n\u2514\u2500 python-lal 7.7.0 would require\n   \u2514\u2500 python >=3.10,<3.11.0a0, for which no candidates were found.\n"
       ],
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/31501592921'>bot CI job</a>)"
     }
