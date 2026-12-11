@@ -70515,6 +70515,18 @@
         "name": "capnproto",
         "pin_version": "1.6.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5784700791.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "eclib",
+        "pin_version": "20261210"
+      }
     }
   ],
   "bad": false,
