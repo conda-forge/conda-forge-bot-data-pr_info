@@ -570,10 +570,22 @@
         "migrator_version": 0,
         "name": "libpq19"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5784693407.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "gsl28"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.08.02.01.13",
+  "pinning_version": "2026.12.10.19.34.51",
   "pre_pr_migrator_attempt_ts": {
     "python314": 1781331238
   },
