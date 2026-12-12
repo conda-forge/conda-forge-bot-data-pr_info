@@ -70555,6 +70555,18 @@
         "migrator_version": 0,
         "name": "geant41150"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5790604042.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "flatbuffers",
+        "pin_version": "26.12.11"
+      }
     }
   ],
   "bad": false,
