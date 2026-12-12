@@ -549,7 +549,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3232368590.json"
+        "closed_by": "dnerini",
+        "labels": [],
+        "merged": false,
+        "number": 54,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -714,7 +718,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5717808356.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 66,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
