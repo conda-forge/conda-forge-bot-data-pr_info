@@ -70542,7 +70542,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5789389161.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 9395,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
