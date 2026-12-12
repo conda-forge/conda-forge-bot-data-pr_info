@@ -337,7 +337,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5705021506.json"
+        "closed_by": "EvenSol",
+        "labels": [],
+        "merged": false,
+        "number": 29,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -348,7 +352,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5783950822.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 30,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
