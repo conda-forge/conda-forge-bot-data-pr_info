@@ -241,7 +241,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5429834879.json"
+        "closed_by": "m-rossi",
+        "labels": [],
+        "merged": false,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
