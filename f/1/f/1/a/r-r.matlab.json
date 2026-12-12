@@ -140,12 +140,24 @@
         "migrator_version": 0,
         "version": "3.8.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5792102880.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "r_base46"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.09.30.16.41.47",
+  "pinning_version": "2026.12.12.08.13.29",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.9.23"
+  "smithy_version": "2026.12.2"
 }
