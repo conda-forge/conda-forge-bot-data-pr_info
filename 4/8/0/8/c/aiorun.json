@@ -207,12 +207,23 @@
         "migrator_version": 1,
         "name": "noarch_python_min"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5791692916.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2026.12.1"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2025.12.12.15.38.47",
+  "pinning_version": "2026.12.12.08.13.29",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "3.53.3"
+  "smithy_version": "2026.12.2"
 }
