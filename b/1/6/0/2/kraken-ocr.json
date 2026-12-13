@@ -89,10 +89,10 @@
   "bad": false,
   "pinning_version": "2026.12.04.16.22.47",
   "pre_pr_migrator_attempt_ts": {
-    "python315": 1797125983
+    "python315": 1797137236
   },
   "pre_pr_migrator_attempts": {
-    "python315": 7
+    "python315": 8
   },
   "pre_pr_migrator_status": {
     "python315": {
@@ -102,7 +102,7 @@
         "linux_64_python3.15.____cp315: Cannot solve the request because of: scipy >=1.15.3,<1.17 cannot be installed because there are no viable options:\n\u251c\u2500 scipy 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.14,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.1 | 1.16.2 would require\n\u2502  \u2514\u2500 python >=3.14.0rc2,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.11,<3.12.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n\u2514\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n   \u2514\u2500 python >=3.13,<3.14.0a0, for which no candidates were found.\n",
         "osx_64_python3.15.____cp315: Cannot solve the request because of: scipy >=1.15.3,<1.17 cannot be installed because there are no viable options:\n\u251c\u2500 scipy 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.14,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.1 | 1.16.2 would require\n\u2502  \u2514\u2500 python >=3.14.0rc2,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n\u251c\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n\u2502  \u2514\u2500 python >=3.11,<3.12.0a0, for which no candidates were found.\n\u2514\u2500 scipy 1.16.0 | 1.16.1 | 1.16.2 | 1.16.3 would require\n   \u2514\u2500 python >=3.13,<3.14.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/49046759795'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/49063634266'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
