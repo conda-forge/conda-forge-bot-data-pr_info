@@ -997,10 +997,21 @@
         "migrator_version": 0,
         "version": "26.0.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5804722214.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "LinuxRISCV64",
+        "migrator_version": 1,
+        "name": "support linux riscv64 platform"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.02.15.51.50",
+  "pinning_version": "2026.12.13.03.16.29",
   "pre_pr_migrator_attempt_ts": {
     "cuda130": 1784256640,
     "libarrow250": 1784232952
@@ -1027,5 +1038,5 @@
       "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/29528481058"
     }
   },
-  "smithy_version": "2026.10.24"
+  "smithy_version": "2026.12.2"
 }
