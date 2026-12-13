@@ -897,10 +897,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4444488581.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 75,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797184299.5988202,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
@@ -909,7 +917,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4983187533.json"
+        "closed_by": "rxm7706",
+        "labels": [],
+        "merged": false,
+        "number": 76,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
