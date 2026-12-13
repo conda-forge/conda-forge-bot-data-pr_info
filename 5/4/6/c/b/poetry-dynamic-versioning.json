@@ -491,7 +491,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4866412862.json"
+        "closed_by": "BastianZim",
+        "labels": [],
+        "merged": false,
+        "number": 41,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -502,7 +506,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5774095709.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 42,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
