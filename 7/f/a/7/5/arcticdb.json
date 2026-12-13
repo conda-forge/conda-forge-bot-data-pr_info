@@ -6239,6 +6239,19 @@
         "migrator_version": 0,
         "name": "azure_core_cpp_1165"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5804770004.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "rc",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "azure_core_cpp_1165"
+      }
     }
   ],
   "bad": false,
