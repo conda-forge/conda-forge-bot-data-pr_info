@@ -117,7 +117,7 @@
         "__lazy_json__": "pr_json/4687834218.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797240081.8724995,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "1.12.0"
