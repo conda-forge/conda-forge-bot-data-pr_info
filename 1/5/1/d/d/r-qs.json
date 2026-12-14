@@ -402,8 +402,21 @@
   ],
   "bad": false,
   "pinning_version": "2026.11.26.11.07.18",
-  "pre_pr_migrator_attempt_ts": {},
-  "pre_pr_migrator_attempts": {},
-  "pre_pr_migrator_status": {},
+  "pre_pr_migrator_attempt_ts": {
+    "r_base46": 1797221539
+  },
+  "pre_pr_migrator_attempts": {
+    "r_base46": 1
+  },
+  "pre_pr_migrator_status": {
+    "r_base46": {
+      "base_branch": "main",
+      "kind": "not-solvable",
+      "messages": [
+        "linux_ppc64le_r_base4.6: Cannot solve the request because of: r-stringfish >=0.15.1 cannot be installed because there are no viable options:\n\u251c\u2500 r-stringfish 0.17.0 | 0.18.0 | 0.19.0 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-stringfish 0.15.7 | 0.16.0 | ... | 0.19.0 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-stringfish 0.15.7 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u2514\u2500 r-stringfish 0.15.7 | 0.16.0 | 0.17.0 would require\n   \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n"
+      ],
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/49201151834'>bot CI job</a>)"
+    }
+  },
   "smithy_version": "2026.11.6"
 }
