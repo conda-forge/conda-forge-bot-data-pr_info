@@ -532,10 +532,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4081445049.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 41,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797287398.3968086,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "1.12.0"
@@ -543,10 +551,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4421530596.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 42,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797287398.3969324,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "1.13.0"
