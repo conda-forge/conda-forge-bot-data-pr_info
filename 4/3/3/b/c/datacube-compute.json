@@ -71,7 +71,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5811930742.json"
+        "closed_by": "alexgleith",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
