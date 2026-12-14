@@ -847,6 +847,17 @@
         "migrator_version": 0,
         "name": "pytorch215"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5821321820.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "ArchRebuild",
+        "migrator_version": 1,
+        "name": "aarch64 and ppc64le addition"
+      }
     }
   ],
   "bad": false,
