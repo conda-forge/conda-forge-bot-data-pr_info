@@ -74,7 +74,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5091739702.json"
+        "closed_by": "ruben-arts",
+        "labels": [],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -97,7 +101,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5492166760.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
