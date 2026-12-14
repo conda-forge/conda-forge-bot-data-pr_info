@@ -2373,7 +2373,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5719983671.json"
+        "closed_by": "xhochy",
+        "labels": [],
+        "merged": false,
+        "number": 226,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2384,7 +2388,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5781657410.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 227,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
