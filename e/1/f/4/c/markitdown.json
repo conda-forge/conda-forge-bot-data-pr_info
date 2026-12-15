@@ -197,7 +197,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4958160804.json"
+        "closed_by": "sarthakpati",
+        "labels": [],
+        "merged": false,
+        "number": 26,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -208,7 +212,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5626683187.json"
+        "closed_by": "sarthakpati",
+        "labels": [],
+        "merged": false,
+        "number": 27,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
