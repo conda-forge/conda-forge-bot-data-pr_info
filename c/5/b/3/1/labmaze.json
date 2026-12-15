@@ -399,6 +399,18 @@
         "migrator_version": 0,
         "name": "pybind11_abi12"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5851494910.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "absl_grpc_proto_26Q4"
+      }
     }
   ],
   "bad": false,
