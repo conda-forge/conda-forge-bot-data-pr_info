@@ -384,7 +384,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4923829110.json"
+        "closed_by": "moritzwilksch",
+        "labels": [],
+        "merged": false,
+        "number": 32,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -395,7 +399,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5027281615.json"
+        "closed_by": "moritzwilksch",
+        "labels": [],
+        "merged": false,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -406,7 +414,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5535381938.json"
+        "closed_by": "moritzwilksch",
+        "labels": [],
+        "merged": false,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
