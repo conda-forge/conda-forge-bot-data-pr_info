@@ -108,7 +108,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2599071305.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -120,7 +124,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3277525546.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 11,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -132,7 +140,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5808845947.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
