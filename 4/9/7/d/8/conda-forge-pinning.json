@@ -70651,6 +70651,18 @@
         "migrator_version": 0,
         "name": "dawn20261210185708"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5843483569.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "ls_hpack240"
+      }
     }
   ],
   "bad": false,
