@@ -1797,6 +1797,17 @@
         "migrator_version": 0,
         "name": "geos3150"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5834540783.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "1.9_60"
+      }
     }
   ],
   "bad": false,
