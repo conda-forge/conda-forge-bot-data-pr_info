@@ -372,7 +372,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5022858388.json"
+        "closed_by": "zaneselvans",
+        "labels": [],
+        "merged": false,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -383,7 +387,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5834507155.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
