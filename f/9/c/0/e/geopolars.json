@@ -26,6 +26,18 @@
         "migrator_version": 0,
         "name": "geos3150"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5d286949-7ecd-4b95-93c9-8f913cc70e27.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "geos3151"
+      }
     }
   ],
   "bad": false,
