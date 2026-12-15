@@ -911,10 +911,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5020424991.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 85,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797368723.3579197,
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
@@ -994,7 +1002,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5850791992.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 92,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
