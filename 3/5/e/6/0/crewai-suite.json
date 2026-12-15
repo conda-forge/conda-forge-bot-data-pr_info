@@ -539,7 +539,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5401936398.json"
+        "closed_by": "soapy1",
+        "labels": [],
+        "merged": false,
+        "number": 43,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -550,7 +554,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5467410564.json"
+        "closed_by": "soapy1",
+        "labels": [],
+        "merged": false,
+        "number": 44,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -561,7 +569,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5570399116.json"
+        "closed_by": "soapy1",
+        "labels": [],
+        "merged": false,
+        "number": 45,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -572,7 +584,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5613371674.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 46,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
