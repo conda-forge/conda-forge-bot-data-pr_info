@@ -110,7 +110,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4490188853.json"
+        "closed_by": "rxm7706",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -121,7 +125,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4783098531.json"
+        "closed_by": "rxm7706",
+        "labels": [],
+        "merged": false,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -132,7 +140,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5187777996.json"
+        "closed_by": "rxm7706",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -143,7 +155,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5837248139.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 15,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
