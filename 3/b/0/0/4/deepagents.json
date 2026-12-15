@@ -789,6 +789,17 @@
         "migrator_version": 0,
         "version": "0.7.52"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5839122157.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "0.7.53"
+      }
     }
   ],
   "bad": false,
