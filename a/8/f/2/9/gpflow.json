@@ -295,7 +295,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4792542456.json"
+        "closed_by": "westinhuang",
+        "labels": [],
+        "merged": false,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -306,7 +310,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4860255174.json"
+        "closed_by": "westinhuang",
+        "labels": [],
+        "merged": false,
+        "number": 35,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -317,7 +325,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5519156106.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 36,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
