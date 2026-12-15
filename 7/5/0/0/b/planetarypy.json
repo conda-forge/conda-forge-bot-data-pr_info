@@ -28,7 +28,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4812235267.json"
+        "closed_by": "michaelaye",
+        "labels": [],
+        "merged": false,
+        "number": 5,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
