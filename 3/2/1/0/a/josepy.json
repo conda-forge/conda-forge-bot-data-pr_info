@@ -144,7 +144,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5252721176.json"
+        "closed_by": "nehaljwani",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -155,7 +159,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5855082837.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
