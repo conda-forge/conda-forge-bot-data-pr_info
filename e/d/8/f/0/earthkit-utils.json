@@ -121,7 +121,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5157635405.json"
+        "closed_by": "iainrussell",
+        "labels": [],
+        "merged": false,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -132,7 +136,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5763135393.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
