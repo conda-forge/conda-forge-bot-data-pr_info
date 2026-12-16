@@ -54,7 +54,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5857221969.json"
+        "closed_by": "paulo2nd",
+        "labels": [],
+        "merged": false,
+        "number": 5,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -65,7 +69,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5858267514.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
