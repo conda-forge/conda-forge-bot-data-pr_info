@@ -2007,6 +2007,17 @@
         "migrator_version": 0,
         "version": "2026.12.9"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5866190486.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2026.12.10"
+      }
     }
   ],
   "bad": false,
