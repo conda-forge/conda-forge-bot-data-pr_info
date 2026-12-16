@@ -4412,7 +4412,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5860606034.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 356,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
