@@ -56,7 +56,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2189560769.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 5,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -68,7 +72,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2425104260.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -79,7 +87,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2788340046.json"
+        "closed_by": "thewchan",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -91,10 +103,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4453157615.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797445083.4362943,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
