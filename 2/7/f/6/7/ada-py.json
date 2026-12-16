@@ -1471,7 +1471,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5853381036.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 474,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1482,7 +1486,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5856934397.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 475,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
