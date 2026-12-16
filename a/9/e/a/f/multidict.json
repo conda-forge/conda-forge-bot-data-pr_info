@@ -1014,6 +1014,17 @@
         "migrator_version": 0,
         "version": "7.3.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5855167085.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "LinuxRISCV64",
+        "migrator_version": 1,
+        "name": "support linux riscv64 platform"
+      }
     }
   ],
   "bad": false,
