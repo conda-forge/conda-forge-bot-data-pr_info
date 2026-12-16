@@ -92,7 +92,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5646023801.json"
+        "closed_by": "kynan",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -103,7 +107,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5723482341.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
