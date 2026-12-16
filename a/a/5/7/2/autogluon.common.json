@@ -147,7 +147,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5867784285.json"
+        "closed_by": "shchur",
+        "labels": [],
+        "merged": false,
+        "number": 60,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
