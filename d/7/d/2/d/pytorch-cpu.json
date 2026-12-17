@@ -2169,7 +2169,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5718395807.json"
+        "closed_by": "hmaarrfk",
+        "labels": [],
+        "merged": false,
+        "number": 576,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2230,7 +2234,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5880461407.json"
+        "closed_by": "hmaarrfk",
+        "labels": [],
+        "merged": false,
+        "number": 588,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
