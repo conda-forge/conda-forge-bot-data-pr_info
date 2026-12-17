@@ -1615,7 +1615,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5242462118.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 401,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1628,7 +1632,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5242477474.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 402,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1641,7 +1649,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5261685387.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 403,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1654,7 +1666,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5261700785.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 404,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1667,7 +1683,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5275739816.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 405,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1679,7 +1699,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5555365269.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 406,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1691,7 +1715,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5555376702.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 407,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1704,7 +1732,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5555384011.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 408,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1717,7 +1749,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5607030551.json"
+        "closed_by": "chrisburr",
+        "labels": [],
+        "merged": false,
+        "number": 412,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
