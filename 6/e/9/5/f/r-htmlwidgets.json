@@ -276,6 +276,19 @@
         "migrator_version": 0,
         "name": "r_base46"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5894449210.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v1.5",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "r_base46"
+      }
     }
   ],
   "bad": false,
