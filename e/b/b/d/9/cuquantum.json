@@ -246,25 +246,24 @@
         "migrator_version": 0,
         "name": "mpich5"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5915878327.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.02.22.21.57.29",
-  "pre_pr_migrator_attempt_ts": {
-    "python315": 1797619065
-  },
-  "pre_pr_migrator_attempts": {
-    "python315": 4
-  },
-  "pre_pr_migrator_status": {
-    "python315": {
-      "base_branch": "main",
-      "kind": "bot-error",
-      "messages": [
-        "Traceback (most recent call last):\n  File \"/opt/conda/lib/python3.14/site-packages/conda_forge_feedstock_ops/__main__.py\", line 105, in _run_bot_task\n    data = func(**kwargs)\n  File \"/opt/conda/lib/python3.14/site-packages/conda_forge_feedstock_ops/__main__.py\", line 223, in _rerender_feedstock\n    msg = rerender_local(fs_dir, **kwargs)\n  File \"/opt/conda/lib/python3.14/site-packages/conda_forge_feedstock_ops/rerender.py\", line 288, in rerender_local\n    raise RuntimeError(f\"Failed to rerender.\noutput: {ret.stdout}\n\")\nRuntimeError: Failed to rerender.\noutput: Adding in variants from internal_defaults\nAdding in variants from /tmp/tmp97dr6xsr/conda-smithy/conda_build_config.yaml\nAdding in variants from /tmp/tmpn573f_a_/cuquantum-feedstock/recipe/conda_build_config.yaml\nAdding in variants from argument_variants\nINFO:conda_smithy.configure_feedstock:Downloading conda-forge-pinning-2026.12.18.15.49.57\nINFO:conda_smithy.configure_feedstock:Extracting conda-forge-pinning to /tmp/tmp97dr6xsr/conda-smithy\nINFO:conda_smithy.configure_feedstock:README rendering is skipped\nINFO:conda_smithy.configure_feedstock:python315.yaml from feedstock is ignored and upstream version is used\nWARNING: Setting build platform. This is only useful when pretending to be on another platform, such as for rendering necessary dependencies on a non-native platform. I trust that you know what you're doing.\nWARNING: Setting build arch. This is only useful when pretending to be on another arch, such as for rendering necessary dependencies on a non-native arch. I trust that you know what you're doing.\nINFO:conda_smithy.configure_feedstock:Applying migrations: /tmp/tmp97dr6xsr/conda-smithy/share/conda-forge/migrations/python315.yaml\nINFO:conda_smithy.configure_feedstock:Applying migrations: /tmp/tmp97dr6xsr/conda-smithy/share/conda-forge/migrations/python315.yaml\nINFO:conda_smithy.configure_feedstock:Applying migrations: /tmp/tmp97dr6xsr/conda-smithy/share/conda-forge/migrations/python315.yaml\nINFO:conda_smithy.configure_feedstock:Applying migrations: /tmp/tmp97dr6xsr/conda-smithy/share/conda-forge/migrations/python315.yaml\n\n\n"
-      ],
-      "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/50341856606"
-    }
-  },
-  "smithy_version": "3.54.2"
+  "pinning_version": "2026.12.18.15.49.57",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
+  "smithy_version": "2026.12.2"
 }
