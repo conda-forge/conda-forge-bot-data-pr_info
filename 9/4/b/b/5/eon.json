@@ -241,10 +241,21 @@
         "migrator_version": 0,
         "name": "capnproto161"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5902475846.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "3.8.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.17.09.09.58",
+  "pinning_version": "2026.12.17.21.28.50",
   "pre_pr_migrator_attempt_ts": {
     "capnproto150": 1784395347,
     "pytorch211": 1783158034,
