@@ -105,7 +105,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5899133418.json"
+        "closed_by": "mattwthompson",
+        "labels": [],
+        "merged": false,
+        "number": 39,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
