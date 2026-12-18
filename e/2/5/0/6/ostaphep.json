@@ -3064,6 +3064,17 @@
         "migrator_version": 0,
         "name": "root_base64202"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5905487213.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "3.8.8.0"
+      }
     }
   ],
   "bad": false,
