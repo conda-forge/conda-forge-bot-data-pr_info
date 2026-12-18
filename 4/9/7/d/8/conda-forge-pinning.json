@@ -70751,6 +70751,18 @@
         "name": "libudev",
         "pin_version": "263"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5903709372.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "cfitsio",
+        "pin_version": "4.8.0"
+      }
     }
   ],
   "bad": false,
