@@ -35,7 +35,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5830092818.json"
+        "closed_by": "olivier-roussel",
+        "labels": [],
+        "merged": false,
+        "number": 4,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
