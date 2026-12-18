@@ -488,10 +488,22 @@
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/50a20bce-cacc-4f2e-b3a0-01f340c2616b.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.17.09.09.58",
+  "pinning_version": "2026.12.18.09.34.34",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
