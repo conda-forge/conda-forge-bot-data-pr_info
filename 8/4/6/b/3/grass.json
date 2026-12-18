@@ -199,7 +199,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5703865390.json"
+        "closed_by": "wenzeslaus",
+        "labels": [],
+        "merged": false,
+        "number": 22,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -231,7 +235,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5774328681.json"
+        "closed_by": "wenzeslaus",
+        "labels": [],
+        "merged": false,
+        "number": 26,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -259,7 +267,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5876159549.json"
+        "closed_by": "wenzeslaus",
+        "labels": [],
+        "merged": false,
+        "number": 38,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
