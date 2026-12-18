@@ -456,10 +456,10 @@
   "bad": false,
   "pinning_version": "2026.12.17.09.09.58",
   "pre_pr_migrator_attempt_ts": {
-    "capnproto161": 1797596005
+    "capnproto161": 1797607891
   },
   "pre_pr_migrator_attempts": {
-    "capnproto161": 5
+    "capnproto161": 6
   },
   "pre_pr_migrator_status": {
     "capnproto161": {
@@ -471,7 +471,7 @@
         "osx_64_python3.11.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n",
         "osx_64_python3.12.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50270001119'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50302061829'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
