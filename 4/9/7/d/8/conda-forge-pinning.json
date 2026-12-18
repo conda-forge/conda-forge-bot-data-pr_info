@@ -70739,6 +70739,18 @@
         "name": "libsystemd",
         "pin_version": "263"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5903689938.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libudev",
+        "pin_version": "263"
+      }
     }
   ],
   "bad": false,
