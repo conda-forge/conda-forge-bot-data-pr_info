@@ -70795,6 +70795,18 @@
         "name": "libprotobuf",
         "pin_version": "7.37.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5909989595.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "elfutils0197"
+      }
     }
   ],
   "bad": false,
