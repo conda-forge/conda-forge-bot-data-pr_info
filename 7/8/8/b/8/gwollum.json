@@ -947,6 +947,19 @@
         "migrator_version": 0,
         "name": "root_base64202"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5899462386.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v4.1.x",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "root_base64202"
+      }
     }
   ],
   "bad": false,
