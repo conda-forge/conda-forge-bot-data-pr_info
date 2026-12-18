@@ -70727,10 +70727,22 @@
         "migrator_version": 0,
         "name": "azure_core_cpp_1165"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5903683084.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libsystemd",
+        "pin_version": "263"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.17.18.25.58",
+  "pinning_version": "2026.12.17.21.28.50",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
