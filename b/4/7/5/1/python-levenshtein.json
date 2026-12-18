@@ -522,7 +522,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5873382939.json"
+        "closed_by": "maxbachmann",
+        "labels": [],
+        "merged": false,
+        "number": 49,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
