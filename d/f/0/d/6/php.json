@@ -1812,7 +1812,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5892383205.json"
+        "closed_by": "wolfv",
+        "labels": [],
+        "merged": false,
+        "number": 148,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
