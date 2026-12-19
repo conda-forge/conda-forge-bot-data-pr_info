@@ -1812,10 +1812,23 @@
         "migrator_version": 0,
         "version": "8.6.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5920372771.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "8.5.x",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "icu79"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.17.09.09.58",
+  "pinning_version": "2026.12.18.15.49.57",
   "pre_pr_migrator_attempt_ts": {
     "icu78": 1786471656
   },
