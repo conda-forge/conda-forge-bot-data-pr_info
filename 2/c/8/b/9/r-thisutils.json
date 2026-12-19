@@ -51,6 +51,18 @@
         "migrator_version": 0,
         "version": "0.5.4"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5919237496.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "r_base46"
+      }
     }
   ],
   "bad": false,
