@@ -451,28 +451,24 @@
         "migrator_version": 0,
         "version": "2.3"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5918652921.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "capnproto161"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.17.09.09.58",
-  "pre_pr_migrator_attempt_ts": {
-    "capnproto161": 1797639841
-  },
-  "pre_pr_migrator_attempts": {
-    "capnproto161": 9
-  },
-  "pre_pr_migrator_status": {
-    "capnproto161": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "linux_64_python3.11.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n",
-        "linux_64_python3.12.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n",
-        "osx_64_python3.11.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n",
-        "osx_64_python3.12.____cpython: Cannot solve the request because of: uhdm 2.2.* cannot be installed because there are no viable options:\n\u2514\u2500 uhdm 2.2 would require\n   \u2514\u2500 capnproto >=1.5.0,<1.5.1.0a0, for which no candidates were found.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/50400870819'>bot CI job</a>)"
-    }
-  },
+  "pinning_version": "2026.12.18.15.49.57",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
   "smithy_version": "2026.12.2"
 }
