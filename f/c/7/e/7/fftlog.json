@@ -324,7 +324,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3013724152.json"
+        "closed_by": "prisae",
+        "labels": [],
+        "merged": false,
+        "number": 23,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -336,7 +340,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4644988014.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 24,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
