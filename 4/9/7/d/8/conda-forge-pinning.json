@@ -70891,6 +70891,18 @@
         "migrator_version": 0,
         "name": "capnproto161"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5920377902.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libgrpc",
+        "pin_version": "1.86"
+      }
     }
   ],
   "bad": false,
