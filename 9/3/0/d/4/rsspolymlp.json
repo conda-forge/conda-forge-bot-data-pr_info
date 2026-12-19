@@ -534,7 +534,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5905374456.json"
+        "closed_by": "hytwakai",
+        "labels": [],
+        "merged": false,
+        "number": 51,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
