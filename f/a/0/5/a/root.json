@@ -1796,10 +1796,22 @@
         "migrator_version": 0,
         "name": "zstd16"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5917271858.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "cfitsio480"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.06.21.14.27",
+  "pinning_version": "2026.12.18.15.49.57",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
