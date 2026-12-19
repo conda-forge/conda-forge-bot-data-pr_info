@@ -70919,6 +70919,18 @@
         "migrator_version": 0,
         "name": "evtgen31"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5926377955.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "davix09"
+      }
     }
   ],
   "bad": false,
@@ -70926,5 +70938,5 @@
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.19"
 }
