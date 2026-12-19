@@ -70939,6 +70939,18 @@
         "migrator_version": 0,
         "name": "davix09"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5928625830.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libgit2",
+        "pin_version": "2.0"
+      }
     }
   ],
   "bad": false,
