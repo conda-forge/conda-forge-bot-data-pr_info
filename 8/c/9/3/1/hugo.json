@@ -1798,7 +1798,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5829961808.json"
+        "closed_by": "dbast",
+        "labels": [],
+        "merged": false,
+        "number": 161,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1828,7 +1832,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5916521134.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 164,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
