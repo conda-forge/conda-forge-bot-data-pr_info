@@ -1858,6 +1858,19 @@
         "migrator_version": 0,
         "name": "davix09"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5923546718.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "6.38.x",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "davix09"
+      }
     }
   ],
   "bad": false,
