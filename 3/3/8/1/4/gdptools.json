@@ -833,7 +833,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5936851910.json"
+        "closed_by": "rmcd-mscb",
+        "labels": [],
+        "merged": false,
+        "number": 80,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
