@@ -70975,6 +70975,18 @@
         "name": "bayesian_analysis_toolkit",
         "pin_version": "1.0.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5941594284.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "simdjson",
+        "pin_version": "5.5"
+      }
     }
   ],
   "bad": false,
