@@ -70963,10 +70963,22 @@
         "name": "libgit2",
         "pin_version": "2.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5937102674.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "bayesian_analysis_toolkit",
+        "pin_version": "1.0.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.19.09.10.19",
+  "pinning_version": "2026.12.20.11.06.04",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
