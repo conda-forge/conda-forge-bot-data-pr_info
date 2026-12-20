@@ -349,7 +349,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5930415583.json"
+        "closed_by": "lmcinnes",
+        "labels": [],
+        "merged": false,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -360,7 +364,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5932564372.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 34,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
