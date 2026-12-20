@@ -1198,10 +1198,21 @@
         "migrator_version": 0,
         "version": "1.9.4"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5934563707.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "1.10.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.11.28.21.29.08",
+  "pinning_version": "2026.12.19.19.50.40",
   "pre_pr_migrator_attempt_ts": {
     "python314t": 1786467771
   },
@@ -1218,5 +1229,5 @@
       "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/31501592921"
     }
   },
-  "smithy_version": "2026.11.6"
+  "smithy_version": "2026.12.19"
 }
