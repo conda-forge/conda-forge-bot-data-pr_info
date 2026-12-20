@@ -10311,10 +10311,22 @@
         "migrator_version": 0,
         "name": "aws_dev26"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5941588320.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "aws_dec26"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.07.17.35.33",
+  "pinning_version": "2026.12.20.11.06.04",
   "pre_pr_migrator_attempt_ts": {
     "s2n177": 1786470364
   },
@@ -10360,5 +10372,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/31514791198'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.19"
 }
