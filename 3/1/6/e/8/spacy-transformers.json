@@ -315,7 +315,7 @@
         "__lazy_json__": "pr_json/2543667434.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797817649.955301,
         "migrator_name": "ArchRebuild",
         "migrator_version": 1,
         "name": "aarch64 and ppc64le addition"
