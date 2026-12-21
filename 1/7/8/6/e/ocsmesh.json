@@ -342,7 +342,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5487048126.json"
+        "closed_by": "felicio93",
+        "labels": [],
+        "merged": false,
+        "number": 32,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -353,7 +357,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5959586360.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 33,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
