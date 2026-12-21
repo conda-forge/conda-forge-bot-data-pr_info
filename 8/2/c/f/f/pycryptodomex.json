@@ -705,7 +705,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4739401140.json"
+        "closed_by": "nehaljwani",
+        "labels": [],
+        "merged": false,
+        "number": 67,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -716,7 +720,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4830406980.json"
+        "closed_by": "nehaljwani",
+        "labels": [],
+        "merged": false,
+        "number": 68,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -727,7 +735,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5191816745.json"
+        "closed_by": "nehaljwani",
+        "labels": [],
+        "merged": false,
+        "number": 69,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
