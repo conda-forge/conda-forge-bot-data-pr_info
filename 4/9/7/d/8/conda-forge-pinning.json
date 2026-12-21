@@ -71011,6 +71011,18 @@
         "name": "gct",
         "pin_version": "6.2.1794334659"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5949913563.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "libonnx",
+        "pin_version": "1.24.0"
+      }
     }
   ],
   "bad": false,
