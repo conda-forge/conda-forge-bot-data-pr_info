@@ -70999,6 +70999,18 @@
         "name": "gsoap",
         "pin_version": "2.8.148"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5949904050.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "gct",
+        "pin_version": "6.2.1794334659"
+      }
     }
   ],
   "bad": false,
@@ -71006,5 +71018,5 @@
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.19"
+  "smithy_version": "2026.12.20"
 }
