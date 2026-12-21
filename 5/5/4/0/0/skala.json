@@ -112,7 +112,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5956432869.json"
+        "closed_by": "awvwgk",
+        "labels": [],
+        "merged": false,
+        "number": 15,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
