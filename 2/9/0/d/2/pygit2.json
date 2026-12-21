@@ -1126,6 +1126,18 @@
         "migrator_version": 0,
         "version": "1.21.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5945325835.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315t"
+      }
     }
   ],
   "bad": false,
@@ -1133,5 +1145,5 @@
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.19"
+  "smithy_version": "2026.12.20"
 }
