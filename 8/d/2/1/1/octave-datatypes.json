@@ -131,7 +131,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3867227871.json"
+        "closed_by": "arjxn-py",
+        "labels": [],
+        "merged": false,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -161,7 +165,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4019455433.json"
+        "closed_by": "arjxn-py",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -172,7 +180,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4100961744.json"
+        "closed_by": "arjxn-py",
+        "labels": [],
+        "merged": false,
+        "number": 13,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -183,7 +195,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5944562436.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
