@@ -86,6 +86,17 @@
         "migrator_version": 0,
         "name": "r_base46"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5949397134.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "1.8.0"
+      }
     }
   ],
   "bad": false,
@@ -93,5 +104,5 @@
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.19"
+  "smithy_version": "2026.12.20"
 }
