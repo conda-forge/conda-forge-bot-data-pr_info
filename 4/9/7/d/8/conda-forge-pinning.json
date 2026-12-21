@@ -70987,6 +70987,18 @@
         "name": "simdjson",
         "pin_version": "5.5"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5943125875.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "gsoap",
+        "pin_version": "2.8.148"
+      }
     }
   ],
   "bad": false,
