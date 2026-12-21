@@ -234,10 +234,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2054425958.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 21,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797813205.032827,
         "migrator_name": "OSXArm",
         "migrator_version": 1,
         "name": "arm osx addition"
