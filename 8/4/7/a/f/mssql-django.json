@@ -191,7 +191,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4574561670.json"
+        "closed_by": "rxm7706",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
