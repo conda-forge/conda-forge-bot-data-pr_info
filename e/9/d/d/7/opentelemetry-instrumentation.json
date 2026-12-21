@@ -802,7 +802,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5887017676.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 102,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
