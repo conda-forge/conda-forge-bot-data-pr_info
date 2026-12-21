@@ -565,7 +565,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5781849491.json"
+        "closed_by": "catanzaromj",
+        "labels": [],
+        "merged": false,
+        "number": 46,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -576,7 +580,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5851295718.json"
+        "closed_by": "catanzaromj",
+        "labels": [],
+        "merged": false,
+        "number": 47,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -587,7 +595,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5901058850.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 48,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
