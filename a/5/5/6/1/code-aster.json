@@ -2430,7 +2430,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5649030837.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 201,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2441,7 +2445,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5776493557.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 202,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2453,7 +2461,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5786043908.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 203,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2464,7 +2476,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5834841472.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 204,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2475,7 +2491,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5922184343.json"
+        "closed_by": "Krande",
+        "labels": [],
+        "merged": false,
+        "number": 205,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
