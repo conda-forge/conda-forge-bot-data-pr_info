@@ -877,10 +877,10 @@
   "bad": false,
   "pinning_version": "2026.12.08.15.55.45",
   "pre_pr_migrator_attempt_ts": {
-    "supportlinuxriscv64platform": 1797970333
+    "supportlinuxriscv64platform": 1797974876
   },
   "pre_pr_migrator_attempts": {
-    "supportlinuxriscv64platform": 93
+    "supportlinuxriscv64platform": 94
   },
   "pre_pr_migrator_status": {
     "supportlinuxriscv64platform": {
