@@ -26914,10 +26914,21 @@
         "migrator_version": 0,
         "name": "azure_core_cpp_1165"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5972759350.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "27.0.0"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.13.03.16.29",
+  "pinning_version": "2026.12.21.20.13.41",
   "pre_pr_migrator_attempt_ts": {
     "aws_c_endofjuly27": 1786473437
   },
@@ -26942,5 +26953,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/31514791198'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.21"
 }
