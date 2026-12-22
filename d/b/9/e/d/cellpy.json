@@ -726,7 +726,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5916691234.json"
+        "closed_by": "jepegit",
+        "labels": [],
+        "merged": false,
+        "number": 93,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
