@@ -71087,6 +71087,18 @@
         "migrator_version": 0,
         "name": "rocksdb1114"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5979053433.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "vmc",
+        "pin_version": "2.3"
+      }
     }
   ],
   "bad": false,
