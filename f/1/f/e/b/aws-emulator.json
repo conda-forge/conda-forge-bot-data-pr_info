@@ -1468,6 +1468,17 @@
         "migrator_version": 0,
         "version": "1.0.1357"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5979999826.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "1.0.1358"
+      }
     }
   ],
   "bad": false,
@@ -1475,5 +1486,5 @@
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.21"
+  "smithy_version": "2026.12.22"
 }
