@@ -105,10 +105,10 @@
   "bad": false,
   "pinning_version": "2025.09.14.12.08.16",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1797958163
+    "r_base46": 1797961610
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 7
+    "r_base46": 8
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -118,7 +118,7 @@
         "osx_64_r_base4.6: Cannot solve the request because of: r-nanotime * cannot be installed because there are no viable options:\n\u251c\u2500 r-nanotime 0.3.12 | 0.3.13 | 0.3.14 | 0.3.15 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.9 | 0.3.10 | ... | 0.3.15 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.7 | 0.3.8 | ... | 0.3.12 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.6 | 0.3.7 | 0.3.8 | 0.3.9 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.2 | 0.3.3 | ... | 0.3.7 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.2.4 | 0.3.2 would require\n\u2502  \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n\u2514\u2500 r-nanotime 0.2.4 | 0.3.2 | ... | 0.3.6 would require\n   \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n",
         "osx_arm64_r_base4.6: Cannot solve the request because of: r-nanotime * cannot be installed because there are no viable options:\n\u251c\u2500 r-nanotime 0.3.12 | 0.3.13 | 0.3.14 | 0.3.15 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.9 | 0.3.10 | ... | 0.3.15 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.7 | 0.3.8 | ... | 0.3.12 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.6 | 0.3.7 | 0.3.8 | 0.3.9 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-nanotime 0.3.2 | 0.3.3 | ... | 0.3.7 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u2514\u2500 r-nanotime 0.3.2 | 0.3.3 | ... | 0.3.6 would require\n   \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51092100537'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51117654632'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.52.2"
