@@ -3263,7 +3263,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5962205783.json"
+        "closed_by": "amotl",
+        "labels": [],
+        "merged": false,
+        "number": 262,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3274,7 +3278,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6000171560.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 263,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
