@@ -1729,12 +1729,23 @@
         "migrator_version": 0,
         "version": "2.159.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6009738856.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2.159.2"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.15.13.08.39",
+  "pinning_version": "2026.12.23.01.26.18",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.22"
 }
