@@ -255,7 +255,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4573526985.json"
+        "closed_by": "dbast",
+        "labels": [],
+        "merged": false,
+        "number": 22,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -266,7 +270,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4651200714.json"
+        "closed_by": "dbast",
+        "labels": [],
+        "merged": false,
+        "number": 23,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -277,7 +285,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5108188615.json"
+        "closed_by": "dbast",
+        "labels": [],
+        "merged": false,
+        "number": 24,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -291,7 +303,7 @@
         "__lazy_json__": "pr_json/5919094568.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798063084.9697547,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
