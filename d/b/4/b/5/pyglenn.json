@@ -58,7 +58,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5966845805.json"
+        "closed_by": "ProfLeao",
+        "labels": [],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -69,7 +73,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5997137936.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
