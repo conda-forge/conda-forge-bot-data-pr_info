@@ -147,10 +147,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4884414633.json"
+        "closed_by": "matthiasdiener",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 20,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798022222.282992,
         "migrator_name": "WinArm64",
         "migrator_version": 1,
         "name": "support windows arm64 platform"
