@@ -273,10 +273,21 @@
         "migrator_version": 0,
         "version": "2.7.28"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6013599458.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2.7.29"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.19.09.10.19",
+  "pinning_version": "2026.12.23.19.35.55",
   "pre_pr_migrator_attempt_ts": {
     "r_base46": 1798010961
   },
@@ -293,5 +304,5 @@
       "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51261100675'>bot CI job</a>)"
     }
   },
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.22"
 }
