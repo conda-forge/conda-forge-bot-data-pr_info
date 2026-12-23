@@ -504,7 +504,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3149676869.json"
+        "closed_by": "bryanwweber",
+        "labels": [],
+        "merged": false,
+        "number": 68,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -516,7 +520,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3442871650.json"
+        "closed_by": "bryanwweber",
+        "labels": [],
+        "merged": false,
+        "number": 70,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -528,7 +536,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3531448584.json"
+        "closed_by": "bryanwweber",
+        "labels": [],
+        "merged": false,
+        "number": 71,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -540,10 +552,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3581564882.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 72,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1797990541.805713,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
@@ -552,7 +572,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4232427929.json"
+        "closed_by": "bryanwweber",
+        "labels": [],
+        "merged": false,
+        "number": 74,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -576,7 +600,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5257976537.json"
+        "closed_by": "bryanwweber",
+        "labels": [],
+        "merged": false,
+        "number": 76,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
