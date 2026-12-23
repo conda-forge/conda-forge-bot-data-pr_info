@@ -162,7 +162,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5992646243.json"
+        "closed_by": "kenodegard",
+        "labels": [],
+        "merged": false,
+        "number": 27,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
