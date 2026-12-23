@@ -565,10 +565,10 @@
   "bad": false,
   "pinning_version": "2026.02.04.00.28.17",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798026352
+    "r_base46": 1798048595
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 1
+    "r_base46": 2
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -580,7 +580,7 @@
         "win_64_python3.13.____cp313: Cannot solve the request because of: No candidates were found for emacs *.\n",
         "win_64_python3.14.____cp314: Cannot solve the request because of: No candidates were found for emacs *.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51295653248'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51332685342'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.54.2"
