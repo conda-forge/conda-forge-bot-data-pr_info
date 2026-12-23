@@ -71187,6 +71187,18 @@
         "name": "libpinocchio",
         "pin_version": "4.2.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6012287425.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "mimalloc",
+        "pin_version": "3.7.3"
+      }
     }
   ],
   "bad": false,
