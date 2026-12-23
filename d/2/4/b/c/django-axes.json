@@ -854,7 +854,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5092677802.json"
+        "closed_by": "swainn",
+        "labels": [],
+        "merged": false,
+        "number": 71,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -865,7 +869,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5445521551.json"
+        "closed_by": "swainn",
+        "labels": [],
+        "merged": false,
+        "number": 72,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -876,7 +884,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5961853785.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 73,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
