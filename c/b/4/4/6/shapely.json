@@ -872,10 +872,22 @@
         "migrator_version": 0,
         "name": "geos3151"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/ca2eab69-7ca7-4041-8d90-da313b779293.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "python315t"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.08.15.55.45",
+  "pinning_version": "2026.12.23.01.26.18",
   "pre_pr_migrator_attempt_ts": {
     "supportlinuxriscv64platform": 1798032468
   },
@@ -892,5 +904,5 @@
       "url": "https://github.com/conda-forge/conda-forge-bot/actions/runs/51021421405"
     }
   },
-  "smithy_version": "2026.12.2"
+  "smithy_version": "2026.12.22"
 }
