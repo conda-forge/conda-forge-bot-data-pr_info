@@ -71211,6 +71211,18 @@
         "migrator_version": 0,
         "name": "msgpack_cxx9"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6021449409.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYamlCreator",
+        "migrator_version": 0,
+        "name": "s2n",
+        "pin_version": "1.7.17"
+      }
     }
   ],
   "bad": false,
