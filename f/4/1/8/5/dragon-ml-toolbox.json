@@ -3581,7 +3581,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5990736589.json"
+        "closed_by": "DrAg0n-BoRn",
+        "labels": [],
+        "merged": false,
+        "number": 285,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3592,7 +3596,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5997152500.json"
+        "closed_by": "DrAg0n-BoRn",
+        "labels": [],
+        "merged": false,
+        "number": 286,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3603,7 +3611,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6002686791.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 287,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
