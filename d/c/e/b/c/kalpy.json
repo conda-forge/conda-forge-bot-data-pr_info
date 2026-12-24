@@ -445,10 +445,10 @@
   "bad": false,
   "pinning_version": "2026.12.15.13.08.39",
   "pre_pr_migrator_attempt_ts": {
-    "python315": 1798107374
+    "python315": 1798112899
   },
   "pre_pr_migrator_attempts": {
-    "python315": 1
+    "python315": 2
   },
   "pre_pr_migrator_status": {
     "python315": {
@@ -460,7 +460,7 @@
         "osx_arm64_python3.15.____cp315: Cannot solve the request because of: pynini * cannot be installed because there are no viable options:\n\u251c\u2500 pynini 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14.0rc3,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14.0rc2,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.13,<3.14.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.11,<3.12.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.10,<3.11.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 would require\n\u2502  \u2514\u2500 python >=3.9,<3.10.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6 | 2.1.6.post1 would require\n\u2502  \u2514\u2500 openfst ==1.8.3, for which no candidates were found.\n\u2514\u2500 pynini 2.1.5 would require\n   \u2514\u2500 openfst ==1.8.2, for which no candidates were found.\n",
         "win_64_python3.15.____cp315: Cannot solve the request because of: pynini * cannot be installed because there are no viable options:\n\u251c\u2500 pynini 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14.0rc3,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.14.0rc2,<3.15.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.13,<3.14.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.12,<3.13.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.11,<3.12.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 | 2.1.7 would require\n\u2502  \u2514\u2500 python >=3.10,<3.11.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6.post1 would require\n\u2502  \u2514\u2500 python >=3.9,<3.10.0a0, for which no candidates were found.\n\u251c\u2500 pynini 2.1.6 | 2.1.6.post1 would require\n\u2502  \u2514\u2500 openfst ==1.8.3, for which no candidates were found.\n\u2514\u2500 pynini 2.1.5 would require\n   \u2514\u2500 openfst ==1.8.2, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51480118208'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51480138201'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
