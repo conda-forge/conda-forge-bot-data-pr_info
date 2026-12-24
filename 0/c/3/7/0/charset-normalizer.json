@@ -465,7 +465,7 @@
         "__lazy_json__": "pr_json/5894039140.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798154860.0917962,
         "migrator_name": "LinuxRISCV64",
         "migrator_version": 1,
         "name": "support linux riscv64 platform"
