@@ -240,10 +240,10 @@
   "bad": false,
   "pinning_version": "2026.07.21.12.11.00",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798072233
+    "r_base46": 1798088517
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 1
+    "r_base46": 2
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -252,7 +252,7 @@
       "messages": [
         "win_64_r_base4.6: Cannot solve the request because of: r-mlr3 >=0.22.1 cannot be installed because there are no viable options:\n\u251c\u2500 r-mlr3 1.8.0 would require\n\u2502  \u2514\u2500 r-mirai >=2.4.1, which cannot be installed because there are no viable options:\n\u2502     \u251c\u2500 r-mirai 2.7.4 would require\n\u2502     \u2502  \u2514\u2500 r-nanonext >=1.1.0, which cannot be installed because there are no viable options:\n\u2502     \u2502     \u2514\u2500 r-nanonext 1.1.0 | 1.1.1 | ... | 1.4.0 would require\n\u2502     \u2502        \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u2502     \u251c\u2500 r-mirai 2.5.0 | 2.5.1 | ... | 2.7.4 would require\n\u2502     \u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u2502     \u251c\u2500 r-mirai 2.4.1 | 2.5.0 | ... | 2.7.4 would require\n\u2502     \u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u2502     \u2514\u2500 r-mirai 2.4.1 | 2.5.0 would require\n\u2502        \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-mlr3 1.1.0 | 1.2.0 | ... | 1.8.0 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-mlr3 0.22.1 | 0.23.0 | ... | 1.8.0 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u2514\u2500 r-mlr3 0.22.1 | 0.23.0 | 1.0.1 | 1.1.0 would require\n   \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51427385253'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51446924103'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.6.14"
