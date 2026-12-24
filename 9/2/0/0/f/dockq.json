@@ -16,7 +16,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2339697657.json"
+        "closed_by": "peterbygrave",
+        "labels": [],
+        "merged": false,
+        "number": 4,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -46,7 +50,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/2974307459.json"
+        "closed_by": "peterbygrave",
+        "labels": [],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
