@@ -74,7 +74,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3550503055.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -88,7 +96,7 @@
         "__lazy_json__": "pr_json/6023861689.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798137708.5006332,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
