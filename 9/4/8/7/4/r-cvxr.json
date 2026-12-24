@@ -235,10 +235,10 @@
   "bad": false,
   "pinning_version": "2026.12.07.09.07.01",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798041505
+    "r_base46": 1798072024
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 2
+    "r_base46": 3
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -250,7 +250,7 @@
         "osx_64_r_base4.6: Cannot solve the request because of: r-gmp >=0.7 cannot be installed because there are no viable options:\n\u251c\u2500 r-gmp 0.7_5 | 0.7_5.1 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_4 | 0.7_5 | 0.7_5.1 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_1 | 0.7_2 | ... | 0.7_5 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_1 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u2514\u2500 r-gmp 0.7_1 | 0.7_2 | 0.7_3 | 0.7_4 would require\n   \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n",
         "osx_arm64_r_base4.6: Cannot solve the request because of: r-gmp >=0.7 cannot be installed because there are no viable options:\n\u251c\u2500 r-gmp 0.7_5 | 0.7_5.1 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_4 | 0.7_5 | 0.7_5.1 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_1 | 0.7_2 | ... | 0.7_5 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-gmp 0.7_1 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u2514\u2500 r-gmp 0.7_1 | 0.7_2 | 0.7_3 | 0.7_4 would require\n   \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51332613618'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51427385253'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
