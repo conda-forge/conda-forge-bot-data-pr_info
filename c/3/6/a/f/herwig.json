@@ -131,6 +131,19 @@
         "migrator_version": 0,
         "name": "fastjet_cxx36"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6033986481.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "branch": "v7.2.x",
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "fastjet_cxx36"
+      }
     }
   ],
   "bad": false,
