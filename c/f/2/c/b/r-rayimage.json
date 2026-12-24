@@ -221,6 +221,17 @@
         "migrator_version": 0,
         "name": "r_base46"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6024641644.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "0.27.1"
+      }
     }
   ],
   "bad": false,
