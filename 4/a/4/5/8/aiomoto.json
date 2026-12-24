@@ -105,7 +105,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4881230634.json"
+        "closed_by": "peterbygrave",
+        "labels": [],
+        "merged": false,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -116,7 +120,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4909279812.json"
+        "closed_by": "peterbygrave",
+        "labels": [],
+        "merged": false,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -127,7 +135,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4996894136.json"
+        "closed_by": "peterbygrave",
+        "labels": [],
+        "merged": false,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -138,7 +150,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5096924661.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 11,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
