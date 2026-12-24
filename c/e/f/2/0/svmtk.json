@@ -163,7 +163,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3479248696.json"
+        "closed_by": "jorgensd",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -175,7 +179,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3855672355.json"
+        "closed_by": "jorgensd",
+        "labels": [],
+        "merged": false,
+        "number": 15,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -187,7 +195,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4652239832.json"
+        "closed_by": "jorgensd",
+        "labels": [],
+        "merged": false,
+        "number": 16,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
