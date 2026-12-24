@@ -266,7 +266,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4300571745.json"
+        "closed_by": "acaprez",
+        "labels": [],
+        "merged": false,
+        "number": 25,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -277,7 +281,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5941212298.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 26,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
