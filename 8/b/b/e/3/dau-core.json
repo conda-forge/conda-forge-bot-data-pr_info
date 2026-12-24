@@ -344,7 +344,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6021213938.json"
+        "closed_by": "timkpaine",
+        "labels": [],
+        "merged": false,
+        "number": 19,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -355,7 +359,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6026035258.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 20,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
