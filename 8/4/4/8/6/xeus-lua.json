@@ -234,7 +234,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5588653539.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 67,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -245,7 +249,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5866351544.json"
+        "closed_by": "JohanMabille",
+        "labels": [],
+        "merged": false,
+        "number": 68,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
