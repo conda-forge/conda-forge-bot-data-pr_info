@@ -216,7 +216,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5869137906.json"
+        "closed_by": "JohanMabille",
+        "labels": [],
+        "merged": false,
+        "number": 41,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
