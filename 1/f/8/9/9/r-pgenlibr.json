@@ -201,10 +201,10 @@
   "bad": false,
   "pinning_version": "2026.12.05.20.43.23",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798136255
+    "r_base46": 1798188607
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 6
+    "r_base46": 7
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -222,7 +222,7 @@
         "win_64_r_base4.5: Cannot solve the request because of: r-base 4.5.* cannot be installed because there are no viable options:\n\u251c\u2500 r-base 4.5.3 would require\n\u2502  \u2514\u2500 libtiff >=4.7.2,<4.8.0a0, which cannot be installed because there are no viable options:\n\u2502     \u251c\u2500 libtiff 4.7.2 would require\n\u2502     \u2502  \u2514\u2500 zstd >=1.6.0,<1.7.0a0, for which no candidates were found.\n\u2502     \u251c\u2500 libtiff 4.7.2 would require\n\u2502     \u2502  \u2514\u2500 libdeflate >=1.26,<1.27.0a0, for which no candidates were found.\n\u2502     \u2514\u2500 libtiff 4.7.2 would require\n\u2502        \u2514\u2500 libdeflate >=1.25,<1.26.0a0, for which no candidates were found.\n\u251c\u2500 r-base 4.5.3 would require\n\u2502  \u2514\u2500 libdeflate >=1.26,<1.27.0a0, for which no candidates were found.\n\u251c\u2500 r-base 4.5.2 | 4.5.3 would require\n\u2502  \u2514\u2500 libdeflate >=1.25,<1.26.0a0, for which no candidates were found.\n\u2514\u2500 r-base 4.5.1 | 4.5.2 would require\n   \u2514\u2500 libdeflate >=1.24,<1.26.0a0, for which no candidates were found.\n",
         "win_64_r_base4.6: Cannot solve the request because of: r-base 4.6.* cannot be installed because there are no viable options:\n\u251c\u2500 r-base 4.6.2 would require\n\u2502  \u2514\u2500 libtiff >=4.7.2,<4.8.0a0, which cannot be installed because there are no viable options:\n\u2502     \u251c\u2500 libtiff 4.7.2 would require\n\u2502     \u2502  \u2514\u2500 zstd >=1.6.0,<1.7.0a0, for which no candidates were found.\n\u2502     \u251c\u2500 libtiff 4.7.2 would require\n\u2502     \u2502  \u2514\u2500 libdeflate >=1.26,<1.27.0a0, for which no candidates were found.\n\u2502     \u2514\u2500 libtiff 4.7.2 would require\n\u2502        \u2514\u2500 libdeflate >=1.25,<1.26.0a0, for which no candidates were found.\n\u251c\u2500 r-base 4.6.2 would require\n\u2502  \u2514\u2500 libdeflate >=1.26,<1.27.0a0, for which no candidates were found.\n\u2514\u2500 r-base 4.6.0 | 4.6.1 | 4.6.2 would require\n   \u2514\u2500 libdeflate >=1.25,<1.26.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51521344754'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51631817848'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
