@@ -560,28 +560,24 @@
         "migrator_version": 0,
         "name": "python314"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6054377076.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "r_base46"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.02.04.00.28.17",
-  "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798223941
-  },
-  "pre_pr_migrator_attempts": {
-    "r_base46": 9
-  },
-  "pre_pr_migrator_status": {
-    "r_base46": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "win_64_python3.11.____cpython: Cannot solve the request because of: No candidates were found for emacs *.\n",
-        "win_64_python3.12.____cpython: Cannot solve the request because of: No candidates were found for emacs *.\n",
-        "win_64_python3.13.____cp313: Cannot solve the request because of: No candidates were found for emacs *.\n",
-        "win_64_python3.14.____cp314: Cannot solve the request because of: No candidates were found for emacs *.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51685816496'>bot CI job</a>)"
-    }
-  },
-  "smithy_version": "3.54.2"
+  "pinning_version": "2026.12.25.10.09.33",
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
+  "smithy_version": "2026.12.22"
 }
