@@ -1216,7 +1216,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5932479787.json"
+        "closed_by": "weiji14",
+        "labels": [],
+        "merged": false,
+        "number": 95,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1227,7 +1231,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5990720851.json"
+        "closed_by": "weiji14",
+        "labels": [],
+        "merged": false,
+        "number": 96,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1238,7 +1246,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6024675278.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 97,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
