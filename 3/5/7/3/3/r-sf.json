@@ -1713,7 +1713,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5902767430.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 169,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": 1798220469.2019808,
@@ -1724,7 +1732,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5910134171.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 170,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
