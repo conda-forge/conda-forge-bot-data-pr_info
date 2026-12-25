@@ -250,10 +250,10 @@
   "bad": false,
   "pinning_version": "2026.12.09.09.55.29",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798151161
+    "r_base46": 1798179773
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 4
+    "r_base46": 5
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -265,7 +265,7 @@
         "osx_arm64_r_base4.6: Cannot solve the request because of: r-corpcor * cannot be installed because there are no viable options:\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 | 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 | 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.5,<3.6.0a0, for which no candidates were found.\n\u2514\u2500 r-corpcor 1.6.9 would require\n   \u2514\u2500 r-base >=3.5.1,<3.5.2.0a0, for which no candidates were found.\n",
         "win_64_r_base4.6: Cannot solve the request because of: r-corpcor * cannot be installed because there are no viable options:\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 | 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 | 1.6.10 would require\n\u2502  \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.5,<3.6.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.5.1,<3.5.2.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.9 would require\n\u2502  \u2514\u2500 r-base >=3.4.1,<3.4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-corpcor 1.6.8 | 1.6.9 would require\n\u2502  \u2514\u2500 r-base 3.3.2.*, for which no candidates were found.\n\u2514\u2500 r-corpcor 1.6.8 | 1.6.9 would require\n   \u2514\u2500 r-base 3.4.1.*, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51554485467'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51614878018'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.12.2"
