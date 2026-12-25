@@ -128,10 +128,10 @@
   "bad": false,
   "pinning_version": "2025.09.24.18.40.34",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798178671
+    "r_base46": 1798184227
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 4
+    "r_base46": 5
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -140,7 +140,7 @@
       "messages": [
         "linux_ppc64le_r_base4.6: Cannot solve the request because of: r-vgam * cannot be installed because there are no viable options:\n\u251c\u2500 r-vgam 1.1_13 | 1.1_14 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-vgam 1.1_11 | 1.1_12 | 1.1_13 | 1.1_14 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-vgam 1.1_8 | 1.1_9 | ... | 1.1_13 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u2514\u2500 r-vgam 1.1_8 | 1.1_9 | 1.1_10 | 1.1_11 would require\n   \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51614878018'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51631801078'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.52.2"
