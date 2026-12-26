@@ -160,6 +160,17 @@
         "migrator_version": 0,
         "version": "2.54.11"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6064707098.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2.54.12"
+      }
     }
   ],
   "bad": false,
