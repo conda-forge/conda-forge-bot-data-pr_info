@@ -109,10 +109,10 @@
   "bad": false,
   "pinning_version": "2025.09.10.05.34.47",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798253411
+    "r_base46": 1798261626
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 8
+    "r_base46": 9
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -121,7 +121,7 @@
       "messages": [
         "linux_64_r_base4.6: Cannot solve the request because of: r-fontbitstreamvera >=0.1.0 cannot be installed because there are no viable options:\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=3.5,<3.6.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n\u251c\u2500 r-fontbitstreamvera 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=3.5.1,<3.5.2.0a0, for which no candidates were found.\n\u2514\u2500 r-fontbitstreamvera 0.1.1 would require\n   \u2514\u2500 r-base >=3.4.1,<3.4.2.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51709362423'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51718900848'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.52.2"
