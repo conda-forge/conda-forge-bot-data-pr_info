@@ -221,10 +221,10 @@
   "bad": false,
   "pinning_version": "2025.09.23.05.52.04",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798253091
+    "r_base46": 1798266809
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 8
+    "r_base46": 9
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -233,7 +233,7 @@
       "messages": [
         "linux_64_r_base4.6: Cannot solve the request because of: r-pkgdepends * cannot be installed because there are no viable options:\n\u251c\u2500 r-pkgdepends 0.9.0 | 0.9.1 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-pkgdepends 0.7.2 | 0.8.0 | 0.9.0 | 0.9.1 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-pkgdepends 0.5.0 | 0.6.0 | ... | 0.9.0 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-pkgdepends 0.3.2 | 0.4.0 | ... | 0.7.2 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-pkgdepends 0.1.1 | 0.1.2 | ... | 0.5.0 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-pkgdepends 0.1.1 would require\n\u2502  \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n\u2514\u2500 r-pkgdepends 0.1.1 | 0.2.0 | ... | 0.3.2 would require\n   \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51709362423'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/51730528553'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.52.2"
