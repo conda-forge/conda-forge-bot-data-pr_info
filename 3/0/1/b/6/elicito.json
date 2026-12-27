@@ -28,7 +28,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5217986814.json"
+        "closed_by": "florence-bockting",
+        "labels": [],
+        "merged": false,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -39,7 +43,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5221187932.json"
+        "closed_by": "florence-bockting",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
