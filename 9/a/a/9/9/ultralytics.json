@@ -9120,7 +9120,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6081379409.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 747,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
