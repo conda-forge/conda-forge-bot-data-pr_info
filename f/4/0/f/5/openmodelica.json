@@ -235,7 +235,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6078010186.json"
+        "closed_by": "conda-forge-admin",
+        "labels": [],
+        "merged": false,
+        "number": 36,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
