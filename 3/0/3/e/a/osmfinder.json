@@ -56,7 +56,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5164691306.json"
+        "closed_by": "RaczeQ",
+        "labels": [],
+        "merged": false,
+        "number": 5,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -67,7 +71,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5208474197.json"
+        "closed_by": "RaczeQ",
+        "labels": [],
+        "merged": false,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -78,7 +86,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5234332364.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
