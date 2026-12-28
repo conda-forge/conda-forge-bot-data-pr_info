@@ -340,10 +340,18 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5986522961.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": true,
+        "number": 29,
+        "state": "closed"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798473658.4034522,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "1.18.0"
