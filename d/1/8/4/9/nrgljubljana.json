@@ -76,7 +76,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6087677215.json"
+        "closed_by": "rokzitko",
+        "labels": [],
+        "merged": false,
+        "number": 12,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
