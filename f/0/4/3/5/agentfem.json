@@ -239,7 +239,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6043326503.json"
+        "closed_by": "haoming-luo",
+        "labels": [],
+        "merged": false,
+        "number": 24,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -250,7 +254,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6098942629.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 25,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
