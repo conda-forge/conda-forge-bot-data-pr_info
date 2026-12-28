@@ -592,7 +592,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5994178923.json"
+        "closed_by": "luzechao",
+        "labels": [],
+        "merged": false,
+        "number": 67,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -604,7 +608,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6084793261.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 68,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
