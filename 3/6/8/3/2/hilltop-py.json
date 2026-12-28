@@ -76,10 +76,21 @@
         "migrator_version": 0,
         "version": "2.5.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/7efe05dc-6bf3-457c-82a3-564f1d2b99be.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "NoarchPythonMinMigrator",
+        "migrator_version": 1,
+        "name": "noarch_python_min"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.23.01.26.18",
+  "pinning_version": "2026.12.27.17.47.02",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
