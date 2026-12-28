@@ -131,7 +131,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6024388859.json"
+        "closed_by": "jsmolic",
+        "labels": [],
+        "merged": false,
+        "number": 14,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -142,7 +146,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6043458512.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 15,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
