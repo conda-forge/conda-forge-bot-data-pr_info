@@ -1279,7 +1279,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5956285802.json"
+        "closed_by": "kmnhan",
+        "labels": [],
+        "merged": false,
+        "number": 104,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1290,7 +1294,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5972561837.json"
+        "closed_by": "kmnhan",
+        "labels": [],
+        "merged": false,
+        "number": 105,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1301,7 +1309,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6007693349.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 106,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -1312,7 +1324,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6078670429.json"
+        "closed_by": "regro-cf-autotick-bot",
+        "labels": [
+          {
+            "name": "bot-rerun"
+          }
+        ],
+        "merged": false,
+        "number": 107,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": 1798445428.2626727,
