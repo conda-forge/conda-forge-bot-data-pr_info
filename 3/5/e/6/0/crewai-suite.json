@@ -644,7 +644,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6071504283.json"
+        "closed_by": "soapy1",
+        "labels": [],
+        "merged": false,
+        "number": 50,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -655,7 +659,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6087643976.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 51,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
