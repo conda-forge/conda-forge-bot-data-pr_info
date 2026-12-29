@@ -105,7 +105,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6110802865.json"
+        "closed_by": "ryodohemmi",
+        "labels": [],
+        "merged": false,
+        "number": 22,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
