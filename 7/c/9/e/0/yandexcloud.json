@@ -3782,7 +3782,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5850823181.json"
+        "closed_by": "xylar",
+        "labels": [],
+        "merged": false,
+        "number": 301,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3793,7 +3797,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5968433455.json"
+        "closed_by": "xylar",
+        "labels": [],
+        "merged": false,
+        "number": 302,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -3804,7 +3812,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6110265496.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 303,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
