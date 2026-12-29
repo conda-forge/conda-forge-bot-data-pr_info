@@ -56,7 +56,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5585030071.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -67,7 +71,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5653438214.json"
+        "closed_by": "BrownMunda1",
+        "labels": [],
+        "merged": false,
+        "number": 7,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -78,7 +86,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5658006989.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 8,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -89,7 +101,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5889377704.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
