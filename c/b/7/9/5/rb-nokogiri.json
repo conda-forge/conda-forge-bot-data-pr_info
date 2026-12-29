@@ -169,7 +169,7 @@
         "__lazy_json__": "pr_json/1354914499.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798502920.253943,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
