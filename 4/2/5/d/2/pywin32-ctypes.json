@@ -268,7 +268,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/4882605447.json"
+        "closed_by": "ccordoba12",
+        "labels": [],
+        "merged": false,
+        "number": 22,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
