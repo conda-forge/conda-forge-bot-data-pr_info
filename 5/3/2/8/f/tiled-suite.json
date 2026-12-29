@@ -1434,7 +1434,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5964637285.json"
+        "closed_by": "mrakitin",
+        "labels": [],
+        "merged": false,
+        "number": 143,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
