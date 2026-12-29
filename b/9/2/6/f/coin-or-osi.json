@@ -151,12 +151,24 @@
         "migrator_version": 0,
         "name": "flang21"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/5ec8780d-c76b-4e75-9327-f5a16cde9b1e.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "flang21"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.08.10.11.23.07",
+  "pinning_version": "2026.12.29.12.23.12",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
-  "smithy_version": "2026.8.9"
+  "smithy_version": "2026.12.22"
 }
