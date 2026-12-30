@@ -142,10 +142,10 @@
   "bad": false,
   "pinning_version": "2024.12.26.18.39.45",
   "pre_pr_migrator_attempt_ts": {
-    "noarch_python_min": 1798638053
+    "noarch_python_min": 1798640013
   },
   "pre_pr_migrator_attempts": {
-    "noarch_python_min": 3
+    "noarch_python_min": 4
   },
   "pre_pr_migrator_status": {
     "noarch_python_min": {
@@ -154,7 +154,7 @@
       "messages": [
         "linux_64_: Cannot solve the request because of: No candidates were found for python >=3.11,<3.10.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/52489138459'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/52489201233'>bot CI job</a>)"
     }
   },
   "smithy_version": "3.45.1"
