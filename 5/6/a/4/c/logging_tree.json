@@ -18,7 +18,7 @@
         "__lazy_json__": "pr_json/2286426852.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798613512.6037908,
         "migrator_name": "NoarchPythonMinMigrator",
         "migrator_version": 1,
         "name": "noarch_python_min"
