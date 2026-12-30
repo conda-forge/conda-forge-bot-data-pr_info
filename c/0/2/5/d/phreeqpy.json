@@ -213,7 +213,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6134913218.json"
+        "closed_by": "ocefpaf",
+        "labels": [],
+        "merged": false,
+        "number": 23,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
