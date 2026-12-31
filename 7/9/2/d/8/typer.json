@@ -825,7 +825,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6151711270.json"
+        "closed_by": "bollwyvl",
+        "labels": [],
+        "merged": false,
+        "number": 110,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -836,7 +840,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6155581084.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 111,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
