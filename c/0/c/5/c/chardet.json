@@ -473,7 +473,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6024755707.json"
+        "closed_by": "dan-blanchard",
+        "labels": [],
+        "merged": false,
+        "number": 60,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
