@@ -3412,6 +3412,17 @@
         "migrator_version": 0,
         "version": "2.3.48"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6164055669.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "2.3.49"
+      }
     }
   ],
   "bad": false,
