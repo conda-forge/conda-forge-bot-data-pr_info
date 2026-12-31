@@ -5,7 +5,7 @@
         "__lazy_json__": "pr_json/1332540018.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798693879.751018,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "2.0.0"
@@ -16,7 +16,7 @@
         "__lazy_json__": "pr_json/1980053010.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798693879.751264,
         "migrator_name": "Version",
         "migrator_version": 0,
         "version": "2.0.1"
@@ -43,7 +43,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6054104927.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
