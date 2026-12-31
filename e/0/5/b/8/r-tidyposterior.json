@@ -182,10 +182,10 @@
   "bad": false,
   "pinning_version": "2026.09.02.08.53.43",
   "pre_pr_migrator_attempt_ts": {
-    "r_base46": 1798747711
+    "r_base46": 1798748873
   },
   "pre_pr_migrator_attempts": {
-    "r_base46": 1
+    "r_base46": 2
   },
   "pre_pr_migrator_status": {
     "r_base46": {
@@ -194,7 +194,7 @@
       "messages": [
         "linux_64_r_base4.6: Cannot solve the request because of: r-rstanarm >=2.21.1 cannot be installed because there are no viable options:\n\u251c\u2500 r-rstanarm 2.32.1 | 2.32.2 would require\n\u2502  \u2514\u2500 r-base >=4.5,<4.6.0a0, for which no candidates were found.\n\u251c\u2500 r-rstanarm 2.32.1 | 2.32.2 would require\n\u2502  \u2514\u2500 r-base >=4.4,<4.5.0a0, for which no candidates were found.\n\u251c\u2500 r-rstanarm 2.21.4 | 2.32.1 would require\n\u2502  \u2514\u2500 r-base >=4.3,<4.4.0a0, for which no candidates were found.\n\u251c\u2500 r-rstanarm 2.21.3 | 2.21.4 | 2.32.1 would require\n\u2502  \u2514\u2500 r-base >=4.2,<4.3.0a0, for which no candidates were found.\n\u251c\u2500 r-rstanarm 2.21.1 | 2.21.3 | 2.21.4 would require\n\u2502  \u2514\u2500 r-base >=4.1,<4.2.0a0, for which no candidates were found.\n\u251c\u2500 r-rstanarm 2.21.1 | 2.21.3 would require\n\u2502  \u2514\u2500 r-base >=4.0,<4.1.0a0, for which no candidates were found.\n\u2514\u2500 r-rstanarm 2.21.1 would require\n   \u2514\u2500 r-base >=3.6,<3.7.0a0, for which no candidates were found.\n"
       ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/52708360951'>bot CI job</a>)"
+      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/52713856842'>bot CI job</a>)"
     }
   },
   "smithy_version": "2026.9.1"
