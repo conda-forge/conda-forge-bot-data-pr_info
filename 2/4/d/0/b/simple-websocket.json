@@ -92,7 +92,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6056345496.json"
+        "closed_by": "woutdenolf",
+        "labels": [],
+        "merged": false,
+        "number": 9,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -103,7 +107,15 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6137216580.json"
+        "closed_by": null,
+        "labels": [
+          {
+            "name": "automerge"
+          }
+        ],
+        "merged": true,
+        "number": 10,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
