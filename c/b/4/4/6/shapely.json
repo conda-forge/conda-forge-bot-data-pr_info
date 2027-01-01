@@ -893,10 +893,10 @@
   "bad": false,
   "pinning_version": "2026.12.23.01.26.18",
   "pre_pr_migrator_attempt_ts": {
-    "supportlinuxriscv64platform": 1798804513
+    "supportlinuxriscv64platform": 1798805446
   },
   "pre_pr_migrator_attempts": {
-    "supportlinuxriscv64platform": 488
+    "supportlinuxriscv64platform": 489
   },
   "pre_pr_migrator_status": {
     "supportlinuxriscv64platform": {
