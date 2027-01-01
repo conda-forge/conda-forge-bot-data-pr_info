@@ -236,6 +236,18 @@
         "migrator_version": 0,
         "version": "0.60.11"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/22a0c67d-4644-48c3-8e2d-19833c153b3e.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "MigrationYaml",
+        "migrator_object_version": 1,
+        "migrator_version": 0,
+        "name": "flang21"
+      }
     }
   ],
   "bad": false,
