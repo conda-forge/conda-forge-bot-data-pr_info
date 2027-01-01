@@ -9237,10 +9237,21 @@
         "migrator_version": 0,
         "version": "8.4.271"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6185731089.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "8.4.272"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.30.09.04.52",
+  "pinning_version": "2027.01.01.20.10.04",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
