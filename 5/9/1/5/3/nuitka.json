@@ -4042,7 +4042,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6163738378.json"
+        "closed_by": "kayhayen",
+        "labels": [],
+        "merged": false,
+        "number": 351,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -4053,7 +4057,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6170170838.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 352,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
