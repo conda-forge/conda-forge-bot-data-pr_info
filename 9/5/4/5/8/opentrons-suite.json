@@ -167,25 +167,23 @@
         "migrator_version": 0,
         "version": "10.2.0"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6174422830.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "NoarchPythonMinMigrator",
+        "migrator_version": 1,
+        "name": "noarch_python_min"
+      }
     }
   ],
   "bad": false,
   "pinning_version": "2026.12.30.09.04.52",
-  "pre_pr_migrator_attempt_ts": {
-    "noarch_python_min": 1798756475
-  },
-  "pre_pr_migrator_attempts": {
-    "noarch_python_min": 9
-  },
-  "pre_pr_migrator_status": {
-    "noarch_python_min": {
-      "base_branch": "main",
-      "kind": "not-solvable",
-      "messages": [
-        "linux_64_: Cannot solve the request because of: aionotify >=0.2.0 cannot be installed because there are no viable options:\n\u251c\u2500 aionotify 0.2.0 would require\n\u2502  \u2514\u2500 python >=3.10,<3.11.0a0, for which no candidates were found.\n\u251c\u2500 aionotify 0.2.0 would require\n\u2502  \u2514\u2500 python >=3.9,<3.10.0a0, for which no candidates were found.\n\u251c\u2500 aionotify 0.2.0 would require\n\u2502  \u2514\u2500 python >=3.8,<3.9.0a0, for which no candidates were found.\n\u251c\u2500 aionotify 0.2.0 would require\n\u2502  \u2514\u2500 python >=3.6,<3.7.0a0, for which no candidates were found.\n\u2514\u2500 aionotify 0.2.0 would require\n   \u2514\u2500 python >=3.7,<3.8.0a0, for which no candidates were found.\n"
-      ],
-      "url": "(<a href='https://github.com/conda-forge/conda-forge-bot/actions/runs/52729901520'>bot CI job</a>)"
-    }
-  },
+  "pre_pr_migrator_attempt_ts": {},
+  "pre_pr_migrator_attempts": {},
+  "pre_pr_migrator_status": {},
   "smithy_version": "2026.12.22"
 }
