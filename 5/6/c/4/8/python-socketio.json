@@ -896,7 +896,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5829310220.json"
+        "closed_by": "synapticarbors",
+        "labels": [],
+        "merged": false,
+        "number": 86,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -907,7 +911,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6197045837.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 87,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
