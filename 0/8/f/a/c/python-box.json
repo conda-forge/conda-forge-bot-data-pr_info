@@ -813,10 +813,21 @@
         "migrator_version": 0,
         "version": "8.3.1"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6191078195.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "8.3.2"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2026.12.30.09.04.52",
+  "pinning_version": "2027.01.01.23.56.38",
   "pre_pr_migrator_attempt_ts": {
     "python314t": 1786457655
   },
