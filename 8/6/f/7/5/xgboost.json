@@ -858,7 +858,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5966761207.json"
+        "closed_by": "chyunsu3",
+        "labels": [],
+        "merged": false,
+        "number": 321,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
