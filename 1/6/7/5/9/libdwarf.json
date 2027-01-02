@@ -319,7 +319,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/3362420776.json"
+        "closed_by": "jeremy-rifkin",
+        "labels": [],
+        "merged": false,
+        "number": 36,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
