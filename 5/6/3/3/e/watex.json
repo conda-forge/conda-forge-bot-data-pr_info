@@ -175,7 +175,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6014699592.json"
+        "closed_by": "earthai-tech",
+        "labels": [],
+        "merged": false,
+        "number": 25,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -186,7 +190,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6058121920.json"
+        "closed_by": "earthai-tech",
+        "labels": [],
+        "merged": false,
+        "number": 26,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -197,7 +205,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6085632894.json"
+        "closed_by": "earthai-tech",
+        "labels": [],
+        "merged": false,
+        "number": 27,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -208,7 +220,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6170118408.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 28,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
