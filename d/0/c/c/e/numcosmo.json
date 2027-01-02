@@ -1198,7 +1198,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6196087689.json"
+        "closed_by": "vitenti",
+        "labels": [],
+        "merged": false,
+        "number": 134,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
