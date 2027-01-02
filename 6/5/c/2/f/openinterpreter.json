@@ -145,10 +145,21 @@
         "migrator_version": 0,
         "version": "0.0.75"
       }
+    },
+    {
+      "PR": {
+        "__lazy_json__": "pr_json/6196780941.json"
+      },
+      "data": {
+        "bot_rerun": false,
+        "migrator_name": "Version",
+        "migrator_version": 0,
+        "version": "0.0.78"
+      }
     }
   ],
   "bad": false,
-  "pinning_version": "2027.01.01.20.10.04",
+  "pinning_version": "2027.01.02.05.40.53",
   "pre_pr_migrator_attempt_ts": {},
   "pre_pr_migrator_attempts": {},
   "pre_pr_migrator_status": {},
