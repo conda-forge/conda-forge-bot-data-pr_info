@@ -72,7 +72,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5956696164.json"
+        "closed_by": "killua156",
+        "labels": [],
+        "merged": false,
+        "number": 5,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -83,7 +87,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6029152282.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 6,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
