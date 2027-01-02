@@ -2,7 +2,11 @@
   "PRed": [
     {
       "PR": {
-        "__lazy_json__": "pr_json/6185525589.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 1,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -28,7 +32,7 @@
         "__lazy_json__": "pr_json/6185818213.json"
       },
       "data": {
-        "bot_rerun": false,
+        "bot_rerun": 1798850394.4492562,
         "migrator_name": "MigrationYaml",
         "migrator_object_version": 1,
         "migrator_version": 0,
