@@ -2017,7 +2017,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/5984842854.json"
+        "closed_by": "theAeon",
+        "labels": [],
+        "merged": false,
+        "number": 179,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
@@ -2028,7 +2032,11 @@
     },
     {
       "PR": {
-        "__lazy_json__": "pr_json/6116739129.json"
+        "closed_by": null,
+        "labels": [],
+        "merged": true,
+        "number": 180,
+        "state": "closed"
       },
       "data": {
         "bot_rerun": false,
